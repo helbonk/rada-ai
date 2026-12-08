@@ -1,0 +1,40 @@
+name: Cập nhật dữ liệu
+
+on:
+  schedule:
+    - cron: "17 23 * * *" # 06:17 sáng giờ Việt Nam mỗi ngày
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+defaults:
+  run:
+    working-directory: rada-ai
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Kiểm tra script
+        run: node scripts/update.mjs --test
+      - name: Thu thập (không dùng AI)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/update.mjs
+      - name: Lưu dữ liệu nếu có thay đổi
+        run: |
+          git config user.name "rada-ai-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "Cập nhật dữ liệu $(date -u +%F)"
+          git push
