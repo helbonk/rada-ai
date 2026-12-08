@@ -28,11 +28,30 @@ export function statusFor(it) {
 
 export function ecoFor(text, fallback) {
   const t = String(text || '').toLowerCase();
-  if (/antigravity/.test(t)) return 'Antigravity';
-  if (/gemini/.test(t)) return 'Gemini';
-  if (/\bcodex\b|chatgpt|openai/.test(t)) return 'GPT';
-  if (/claude/.test(t)) return 'Claude';
-  return fallback || 'Chung';
+  const hit = [[/antigravity/, 'Antigravity'], [/gemini/, 'Gemini'], [/\bcodex\b|chatgpt|openai/, 'GPT'], [/claude/, 'Claude']].filter(([re]) => re.test(t)).map(([, e]) => e);
+  if (hit.length > 1) return 'Chung'; // dùng được cho nhiều hệ AI
+  return hit[0] || fallback || 'Chung';
+}
+
+// Dịch máy miễn phí (không phải AI tạo sinh, không cần khoá). Lỗi thì trả về null, trang hiện bản tiếng Anh.
+export const parseGtx = (j) => (Array.isArray(j?.[0]) ? j[0].map((x) => x?.[0] || '').join('').trim() : '') || null;
+let translated = 0;
+async function toVi(text) {
+  if (!text || translated >= 60) return null; // shortcut: tối đa 60 câu mỗi lần chạy, phần còn lại dịch ở lần sau
+  try {
+    const r = await fetch('https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=vi&dt=t&q=' + encodeURIComponent(text.slice(0, 500)));
+    if (!r.ok) return null;
+    translated++;
+    await new Promise((ok) => setTimeout(ok, 250));
+    return parseGtx(await r.json());
+  } catch { return null; }
+}
+// Giữ bản tiếng Việt đã có nếu mô tả gốc không đổi; mô tả mới hoặc vừa đổi thì dịch lại.
+async function bilingual(it, en) {
+  it.descEn = en || '';
+  if (en && (!it.descVi || (it.descSrc && it.descSrc !== en))) it.descVi = (await toVi(en)) || it.descVi || '';
+  it.descSrc = en || '';
+  it.desc = it.descVi || it.descEn;
 }
 
 const ignored = (text, words) => words.some((w) => String(text || '').toLowerCase().includes(w.toLowerCase()));
@@ -93,14 +112,15 @@ async function main() {
       const it = old || { id, found: TODAY, source: 'config' };
       Object.assign(it, {
         repo: g.full_name, name: g.full_name.split('/')[1] === 'skills' ? g.full_name : g.name, url: g.html_url,
-        desc: it.descVi || g.description || '', stars: g.stargazers_count, pushed: g.pushed_at, lastRelease: rel || it.lastRelease || null,
-        eco: r.eco || it.eco || ecoFor(g.full_name + ' ' + g.description + ' ' + (g.topics || []).join(' ')),
+        stars: g.stargazers_count, pushed: g.pushed_at, lastRelease: rel || it.lastRelease || null,
+        eco: r.eco || ecoFor(g.full_name + ' ' + g.description + ' ' + (g.topics || []).join(' '), it.eco),
         type: r.type || it.type || 'Skill', checked: TODAY,
         starred: mine.stars.has(id), lists: mine.lists[id] || [],
       });
       const auto = tagsFor([g.full_name, g.description, ...(g.topics || [])].join(' '), cfg.tagRules);
       it.tags = [...new Set([...(it.tagsAI || []), ...auto])].slice(0, 6);
-      it.hist = [...(it.hist || []).filter(([d]) => d !== TODAY), [TODAY, g.stargazers_count]].slice(-60);
+      await bilingual(it, g.description);
+      it.hist = [...(it.hist || []).filter(([d]) => d < TODAY), [TODAY, g.stargazers_count]].slice(-60);
       it.starsPrev = (it.hist.find(([d]) => daysAgo(d) >= 6.5) || it.hist[0])[1];
       it.status = statusFor(it);
       byId.set(id, it);
@@ -124,10 +144,11 @@ async function main() {
     if (added >= limit || byId.has(id) || ignored(g.full_name + ' ' + g.description, cfg.ignore)) continue;
     const text = [g.full_name, g.description, ...(g.topics || [])].join(' ');
     byId.set(id, {
-      id, repo: g.full_name, name: g.name, url: g.html_url, desc: g.description || '', stars: g.stargazers_count, pushed: g.pushed_at,
+      id, repo: g.full_name, name: g.name, url: g.html_url, stars: g.stargazers_count, pushed: g.pushed_at,
       eco: ecoFor(text, eco), type: /plugin/i.test(text) ? 'Plugin' : /extension/i.test(text) ? 'Extension' : 'Skill',
       found: TODAY, checked: TODAY, source: 'tự tìm', tags: tagsFor(text, cfg.tagRules), hist: [[TODAY, g.stargazers_count]], starsPrev: g.stargazers_count, status: 'moi',
     });
+    await bilingual(byId.get(id), g.description);
     added++;
   }
 
@@ -138,7 +159,7 @@ async function main() {
     try {
       if (s.q) {
         const r = await getJSON(`https://hn.algolia.com/api/v1/search?query=${encodeURIComponent(s.q)}&tags=story&numericFilters=created_at_i>${weekAgo},points>40&hitsPerPage=5`);
-        for (const h of r.hits) news.set('hn-' + h.objectID, { id: 'hn-' + h.objectID, date: iso(h.created_at), title: h.title, summary: `${h.points} điểm, ${h.num_comments} bình luận trên Hacker News`, source: 'Hacker News', url: h.url?.startsWith('https://') ? h.url : `https://news.ycombinator.com/item?id=${h.objectID}`, heat: h.points > 300 ? 3 : h.points > 120 ? 2 : 1 });
+        for (const h of r.hits) news.set('hn-' + h.objectID, { id: 'hn-' + h.objectID, date: iso(h.created_at), title: h.title, titleVi: news.get('hn-' + h.objectID)?.titleVi || (await toVi(h.title)) || '', summary: `${h.points} điểm, ${h.num_comments} bình luận trên Hacker News`, source: 'Hacker News', url: h.url?.startsWith('https://') ? h.url : `https://news.ycombinator.com/item?id=${h.objectID}`, heat: h.points > 300 ? 3 : h.points > 120 ? 2 : 1 });
       } else if (s.sub) {
         const r = await getJSON(`https://www.reddit.com/r/${s.sub}/top.json?t=week&limit=5`);
         for (const c of r.data.children.map((x) => x.data).filter((p) => !p.stickied && !p.over_18))
@@ -166,6 +187,9 @@ if (process.argv.includes('--test')) {
   assert.equal(ecoFor('gemini-cli extension'), 'Gemini');
   assert.equal(ecoFor('codex plugin for chatgpt'), 'GPT');
   assert.equal(ecoFor('random repo', 'Claude'), 'Claude');
+  assert.equal(ecoFor('works with Claude Code and Codex'), 'Chung');
+  assert.equal(parseGtx([[['Xin chào ', 'Hello '], ['thế giới', 'world']]]), 'Xin chào thế giới');
+  assert.equal(parseGtx(null), null);
   const d = (n) => iso(Date.now() - n * DAY);
   assert.equal(statusFor({ stars: 1100, hist: [[d(7), 1000]], found: d(60), pushed: d(1) }), 'hot');
   assert.equal(statusFor({ stars: 990, hist: [[d(7), 1000]], found: d(60), pushed: d(1) }), 'giam');
