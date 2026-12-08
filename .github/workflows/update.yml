@@ -11,11 +11,6 @@ permissions:
 concurrency:
   group: update
   cancel-in-progress: false
-
-defaults:
-  run:
-    working-directory: rada-ai
-
 jobs:
   update:
     runs-on: ubuntu-latest
