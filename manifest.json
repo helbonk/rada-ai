@@ -1,0 +1,11 @@
+{
+  "name": "Ra-đa AI",
+  "short_name": "Ra-đa AI",
+  "description": "Theo dõi skill, plugin, AI mới và tin hot của Claude, Gemini, GPT, Antigravity",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14161f",
+  "theme_color": "#14161f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
