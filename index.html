@@ -227,6 +227,21 @@ textarea{width:100%;background:var(--bg);border:1px solid var(--line);border-rad
 .ctab thead td{font-weight:800;font-size:16px}
 @media(max-width:760px){.cmpbar{bottom:76px;width:calc(100% - 24px)}}
 </style>
+<style>
+.dhead{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,320px);gap:16px;margin-bottom:16px}
+.dhead h1{font-size:clamp(26px,3vw,36px);font-weight:800;line-height:1.1;margin:10px 0 6px;overflow-wrap:anywhere}
+.spark{width:100%;height:120px;display:block}
+.kv3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
+.kv3 div{background:var(--p2);border-radius:12px;padding:10px 12px}.kv3 small{display:block;color:var(--mute);font-size:12px}.kv3 b{font-size:18px;white-space:nowrap}
+.cmd{display:flex;gap:8px;align-items:center;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:6px 6px 6px 12px;font:13px/1.4 ui-monospace,Menlo,monospace;margin-top:8px}
+.cmd code{flex:1;overflow-x:auto;white-space:nowrap}
+.copy{height:30px;padding:0 10px;border-radius:8px;border:0;background:var(--p2);cursor:pointer;font:700 12px Manrope,sans-serif;color:var(--ink);white-space:nowrap}
+.inrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.inrow:last-child{border:0}.inrow b{display:block;font-size:15px;overflow-wrap:anywhere}.inrow p{font-size:13px;color:var(--mute);margin-top:2px}
+.dsearch{width:100%;height:42px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 14px;font-size:16px;margin-bottom:6px}
+@media(max-width:900px){.dhead{grid-template-columns:1fr}}
+</style>
+<section id="v-det" hidden><div id="det"></div></section>
 <section id="v-cmp" hidden>
 <div class="lh"><h1>So sánh</h1><span class="mute">Chọn tối đa 3 mục bằng nút "So sánh" trên thẻ</span></div>
 <div class="panel" style="overflow-x:auto" id="cmp"></div>
@@ -244,7 +259,7 @@ const FCOL=['#7b74ff','#e39a74','#5b8def','#3fbf9b','#f5c84c','#ff8a7a','#b38cf5
 const ST={hot:['Hot','#ff8a7a','#3a1f1f'],moi:['Mới','#5fd4a0','#16332a'],on:['Ổn định','#c9cde0','#2a2e40'],giam:['Giảm','#8fb2ff','#1f2a45'],bo:['Bỏ rơi','#8a90a6','#25283a']};
 const rank={hot:0,moi:1,on:2,giam:3,bo:4};
 const VIEWS=['tong-quan','skills','ai-moi','tin-hot','theo-doi','thu-muc','nguon','so-sanh'];
-const S={v:'tong-quan',fid:'',eco:'Tất cả',st:'',tag:'',sort:'hot',q:'',items:[],ai:[],news:[],folders:[],meta:{},ok:0,fcol:FCOL[0],cmp:[]};
+const S={v:'tong-quan',fid:'',eco:'Tất cả',st:'',tag:'',sort:'hot',q:'',items:[],ai:[],news:[],folders:[],meta:{},cty:'',when:'',wfrom:'',wto:'',ok:0,fcol:FCOL[0],cmp:[]};
 const $=id=>document.getElementById(id);
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const url=u=>typeof u==='string'&&u.startsWith('https://')?u:'';
@@ -253,7 +268,7 @@ const day=s=>{if(!s)return'';const[y,m,d]=String(s).slice(0,10).split('-');retur
 const delta=o=>o.stars!=null&&o.starsPrev!=null?o.stars-o.starsPrev:null;
 const ini=n=>esc(String(n||'?').replace(/[^\p{L}\p{N}]/gu,'').slice(0,2).toUpperCase()||'?');
 const tagsOf=o=>Array.isArray(o.tags)?o.tags.map(String):[];
-const match=o=>{const q=S.q.trim().toLowerCase().replace(/^#/,'');return !q||[o.name,o.desc,o.note,o.maker,o.title,o.titleVi,o.descEn,o.descVi,o.summary,o.source,o.eco,...tagsOf(o)].some(v=>String(v||'').toLowerCase().includes(q))};
+const match=o=>{const q=S.q.trim().toLowerCase().replace(/^#/,'');return !q||[o.name,o.desc,o.note,o.maker,o.title,o.titleVi,ctyName(o.country),o.location,o.descEn,o.descVi,o.summary,o.source,o.eco,...tagsOf(o)].some(v=>String(v||'').toLowerCase().includes(q))};
 const hotSort=(a,b)=>(rank[a.status]??9)-(rank[b.status]??9)||(b.stars||0)-(a.stars||0);
 const stPill=s=>{const t=ST[s]||ST.on;return `<span class="st" style="color:${t[1]};background:${t[2]}">${t[0]}</span>`};
 const starsUI=r=>`<span class="stars" role="group" aria-label="Điểm của bạn">${[1,2,3,4,5].map(i=>`<button data-r="${i}" class="${i<=(r||0)?'on':''}" aria-label="${i} điểm">★</button>`).join('')}</span>`;
@@ -267,15 +282,15 @@ const newsIcon=n=>/reddit/i.test(n.source)?'ti-brand-reddit':/github/i.test(n.so
 
 function route(){
   const h=location.hash.slice(1);S.fid='';
-  if(h.startsWith('f-')&&S.folders.some(f=>f.id===h.slice(2))){S.v='folder';S.fid=h.slice(2)}else S.v=VIEWS.includes(h)?h:'tong-quan';
+  if(h.startsWith('f-')&&S.folders.some(f=>f.id===h.slice(2))){S.v='folder';S.fid=h.slice(2)}else if(h.startsWith('xem-')){S.v='xem';S.xid=h.slice(4)}else S.v=VIEWS.includes(h)?h:'tong-quan';
   document.querySelectorAll('.side a').forEach(a=>a.setAttribute('aria-current',(a.dataset.v===S.v||(S.fid&&a.dataset.f===S.fid))?'page':'false'));
   if(S.v!=='skills')S.st='';render()}
 
 function render(){
-  $('v-home').hidden=S.v!=='tong-quan';$('v-src').hidden=S.v!=='nguon';$('v-cmp').hidden=S.v!=='so-sanh';$('v-list').hidden=['tong-quan','nguon','so-sanh'].includes(S.v);cmpBar();
+  $('v-home').hidden=S.v!=='tong-quan';$('v-src').hidden=S.v!=='nguon';$('v-cmp').hidden=S.v!=='so-sanh';$('v-det').hidden=S.v!=='xem';$('v-list').hidden=['tong-quan','nguon','so-sanh','xem'].includes(S.v);cmpBar();
   sideFolders();
   if(!S.ok)return;
-  if(S.v==='tong-quan')home();else if(S.v==='nguon')sources();else if(S.v==='so-sanh')compare();else list();
+  if(S.v==='tong-quan')home();else if(S.v==='nguon')sources();else if(S.v==='so-sanh')compare();else if(S.v==='xem')detail();else list();
 }
 
 function sideFolders(){
@@ -292,7 +307,7 @@ function home(){
     radar(it);
   }
   $('rank').innerHTML=it.filter(o=>o.stars!=null).sort((a,b)=>(b.stars||0)-(a.stars||0)).slice(0,5).map((o,i)=>{const d=delta(o);
-    return `<li><span class="mute">${i+1}</span><span class="av" style="background:${EC[o.eco]||EC.Chung}">${ini(o.name)}</span><span><b>${esc(o.name)}</b><small>${esc(o.eco)}</small></span><span style="text-align:right;font-size:13px"><b style="font-size:14px">★ ${k(o.stars)}</b>${d?`<small style="color:${d>0?'var(--up)':'var(--down)'}">${d>0?'+':''}${k(d)}</small>`:''}</span></li>`}).join('')||'<li class="mute">Chưa có dữ liệu sao.</li>';
+    return `<li><span class="mute">${i+1}</span><span class="av" style="background:${EC[o.eco]||EC.Chung}">${ini(o.name)}</span><span><b><a href="#xem-${slugOf(o.id)}" style="text-decoration:none">${esc(o.name)}</a></b><small>${esc(o.eco)}</small></span><span style="text-align:right;font-size:13px"><b style="font-size:14px">★ ${k(o.stars)}</b>${d?`<small style="color:${d>0?'var(--up)':'var(--down)'}">${d>0?'+':''}${k(d)}</small>`:''}</span></li>`}).join('')||'<li class="mute">Chưa có dữ liệu sao.</li>';
   const c={hot:0,moi:0,on:0,giam:0};S.items.forEach(o=>{const s=o.status==='bo'?'giam':o.status;if(s in c)c[s]++});
   $('tiles').innerHTML=[['hot','Đang hot'],['moi','Mới'],['on','Ổn định'],['giam','Giảm hoặc bỏ rơi']].map(([s,l])=>`<button class="tile" data-st="${s}"><b style="color:${ST[s][1]}">${c[s]}</b><span>${l}</span></button>`).join('');
   const ecos=['Claude','Gemini','GPT','Antigravity'],max=Math.max(1,...ecos.map(e=>S.items.filter(o=>o.eco===e).length));
@@ -323,33 +338,82 @@ function list(){
   const ecos=['Tất cả','Claude','Gemini','GPT','Antigravity'];
   $('chips').innerHTML=(isN?'':ecos.map(e=>`<button class="chip" data-eco="${e}" aria-pressed="${S.eco===e}">${e!=='Tất cả'?`<span class="dotc" style="background:${EC[e]}"></span>`:''}${e}</button>`).join(''))
     +(S.st?`<button class="chip" id="clr" aria-pressed="true">${ST[S.st][0]} <i class="ti ti-x" aria-hidden="true"></i></button>`:'')
+    +whenUI()+'<span id="ctyslot" style="display:contents"></span>'
     +(isF&&!fol.gh?`<button class="chip" id="delf"><i class="ti ti-trash" aria-hidden="true"></i>Xoá thư mục</button>`:'')
-    +(!isN&&!isAI?`<select class="sort" id="sort" aria-label="Sắp xếp"><option value="hot">Nóng nhất</option><option value="stars">Nhiều sao nhất</option><option value="new">Mới phát hiện</option><option value="rate">Điểm của bạn</option></select>`:'');
-  const so=$('sort');if(so)so.value=S.sort;
+    +(!isN&&!isAI?`<select class="sort" id="sort" aria-label="Sắp xếp"><option value="hot">Nóng nhất</option><option value="stars">Nhiều sao nhất</option><option value="new">Mới tạo nhất</option><option value="old">Cũ nhất</option><option value="found">Mới phát hiện</option><option value="rate">Điểm của bạn</option></select>`:'');
+  const so=$('sort');if(so)so.value=S.sort;const wh=$('when');if(wh)wh.value=S.when;
   const pool=isN?S.news:isAI?S.ai:v==='theo-doi'?all().filter(o=>o.follow):isF?all().filter(o=>inF(o,fol)):S.items;
-  tagBar(pool);
-  let a=pool.filter(o=>(isN||S.eco==='Tất cả'||o.eco===S.eco)&&match(o)&&(!S.tag||tagsOf(o).includes(S.tag)));
+  tagBar(pool);const cs=$('ctyslot');if(cs&&!isN)cs.innerHTML=ctyUI(pool);
+  let a=pool.filter(o=>(isN||S.eco==='Tất cả'||o.eco===S.eco)&&match(o)&&inWhen(o)&&(isN||!S.cty||(o.country||'?')===S.cty)&&(!S.tag||tagsOf(o).includes(S.tag)));
   if(isN){a.sort((x,y)=>String(y.date).localeCompare(String(x.date)));$('l-count').textContent=a.length+' tin';
     $('list').innerHTML=a.length?`<div class="panel nl">${a.map(newsRow).join('')}</div>`:'<div class="empty">Chưa có tin nào khớp.</div>';return}
   if(S.st)a=a.filter(o=>S.st==='giam'?(o.status==='giam'||o.status==='bo'):o.status===S.st);
-  a.sort(isAI?(x,y)=>String(y.date).localeCompare(String(x.date)):{hot:hotSort,stars:(x,y)=>(y.stars||0)-(x.stars||0),new:(x,y)=>String(y.found).localeCompare(String(x.found)),rate:(x,y)=>(y.rating||0)-(x.rating||0)}[S.sort]);
+  a.sort(isAI?(x,y)=>String(y.date).localeCompare(String(x.date)):{hot:hotSort,stars:(x,y)=>(y.stars||0)-(x.stars||0),new:(x,y)=>dOf(y).localeCompare(dOf(x)),old:(x,y)=>(dOf(x)||'9').localeCompare(dOf(y)||'9'),found:(x,y)=>String(y.found).localeCompare(String(x.found)),rate:(x,y)=>(y.rating||0)-(x.rating||0)}[S.sort]);
   $('l-count').textContent=a.length+' mục';
   $('list').innerHTML=a.length?`<div class="grid">${a.map(card).join('')}</div>`:`<div class="empty">${v==='theo-doi'?'Bấm "Theo dõi" trên một thẻ để đưa nó vào đây.':isF?'Thư mục trống. Chọn thư mục này ở ô "Thư mục" trên một thẻ để thêm vào.':'Không có mục nào khớp bộ lọc.'}</div>`;
 }
 
 function card(o){
-  const ai=o.kind!=null,d=delta(o),l=url(o.url),col=ai?'ai':'items',tg=tagsOf(o);
+  const ai=o.kind!=null,d=delta(o),l='#xem-'+slugOf(o.id),col=ai?'ai':'items',tg=tagsOf(o),cn=o.counts||{};
   return `<article class="card${o.follow?' fol':''}" data-id="${esc(o.id)}" data-c="${col}">
-  <div class="chead"><span class="av" style="background:${EC[o.eco]||EC.Chung}">${ini(o.name)}</span><span><b>${l?`<a href="${esc(l)}">${esc(o.name)}</a>`:esc(o.name)}</b><small>${esc(ai?o.maker:o.eco+' · '+(o.type||''))}</small></span>${ai?`<span class="st" style="color:#c9cde0;background:#2a2e40">${esc(o.kind)}</span>`:stPill(o.status)}</div>
+  <div class="chead"><span class="av" style="background:${EC[o.eco]||EC.Chung}">${ini(o.name)}</span><span><b><a href="${esc(l)}">${esc(o.name)}</a></b><small>${esc(ai?o.maker:o.eco+' · '+(o.type||'')+(o.country?' · '+ctyName(o.country):''))}</small></span>${ai?`<span class="st" style="color:#c9cde0;background:#2a2e40">${esc(o.kind)}</span>`:stPill(o.status)}</div>
   <div class="desc">${bi(o)}</div>
   ${tg.length?`<div class="ctags">${tg.map(t=>`<button data-tag="${esc(t)}">#${esc(t)}</button>`).join('')}</div>`:''}
   <div class="meta">${ai?`<span><small>Ra mắt</small><b>${day(o.date)||'–'}</b></span><span><small>Giá</small><b>${esc(o.price||'–')}</b></span>`
-   :`<span><small>Sao GitHub</small><b>★ ${k(o.stars)}${d?` <span style="color:${d>0?'var(--up)':'var(--down)'}">${d>0?'+':''}${k(d)}</span>`:''}</b></span><span><small>Phát hiện</small><b>${day(o.found)||'–'}</b></span>`}</div>
+   :`<span><small>Sao GitHub</small><b>★ ${k(o.stars)}${d?` <span style="color:${d>0?'var(--up)':'var(--down)'}">${d>0?'+':''}${k(d)}</span>`:''}</b></span><span><small>${o.created?'Ngày tạo':'Phát hiện'}</small><b>${day(o.created||o.found)||'–'}</b></span>`}</div>
+  ${cn.skills||cn.plugins?`<a class="btn" href="${esc(l)}" style="height:36px;justify-content:center"><i class="ti ti-list-details" aria-hidden="true"></i>Xem bên trong: ${[cn.skills?cn.skills+' skill':'',cn.plugins?cn.plugins+' plugin':''].filter(Boolean).join(', ')}</a>`:''}
   <div class="mine">${starsUI(o.rating)}<button class="cbtn" aria-pressed="${S.cmp.includes(o.id)}">So sánh</button></div>
   <div class="mine"><select class="fsel" aria-label="Thư mục của ${esc(o.name)}"><option value="">Chọn thư mục</option>${S.folders.filter(f=>!f.gh).map(f=>`<option value="${esc(f.id)}"${o.folder===f.id?' selected':''}>${esc(f.name)}</option>`).join('')}<option value="__new">+ Thư mục mới…</option></select><button class="fbtn" style="margin-left:auto" aria-pressed="${!!o.follow}">${o.follow?'Đang theo dõi':'Theo dõi'}</button></div>
   <textarea rows="1" placeholder="Ghi chú của bạn" aria-label="Ghi chú cho ${esc(o.name)}">${esc(o.note)}</textarea><div class="saved"></div></article>`;
 }
 
+const CN={VN:'Việt Nam',CN:'Trung Quốc',TW:'Đài Loan',JP:'Nhật Bản',KR:'Hàn Quốc',IN:'Ấn Độ',US:'Mỹ',CA:'Canada',GB:'Anh',DE:'Đức',FR:'Pháp',NL:'Hà Lan',ES:'Tây Ban Nha',IT:'Ý',SE:'Thuỵ Điển',CH:'Thuỵ Sĩ',PL:'Ba Lan',UA:'Ukraina',RU:'Nga',TR:'Thổ Nhĩ Kỳ',IL:'Israel',SG:'Singapore',ID:'Indonesia',TH:'Thái Lan',PH:'Philippines',MY:'Malaysia',AU:'Úc',NZ:'New Zealand',BR:'Brazil',AR:'Argentina',MX:'Mexico',NG:'Nigeria',AE:'UAE',PK:'Pakistan',BD:'Bangladesh',EG:'Ai Cập'};
+const ctyName=c=>CN[c]||c||'';
+const ctyUI=pool=>{const n={};pool.forEach(o=>{const c=o.country||'?';n[c]=(n[c]||0)+1});const cs=Object.keys(n).filter(c=>c!=='?').sort((a,b)=>n[b]-n[a]);
+  return cs.length?`<select class="sort" id="cty" aria-label="Lọc theo quốc gia" style="margin-left:0"><option value="">Mọi quốc gia</option>${cs.map(c=>`<option value="${esc(c)}"${S.cty===c?' selected':''}>${esc(ctyName(c))} (${n[c]})</option>`).join('')}${n['?']?`<option value="?"${S.cty==='?'?' selected':''}>Chưa rõ (${n['?']})</option>`:''}</select>`:''};
+const dOf=o=>String(o.created||o.date||o.found||'').slice(0,10);
+const inWhen=o=>{const d=dOf(o);if(!S.when)return true;if(!d)return false;
+  if(S.when==='range'){const m=d.slice(0,7);return(!S.wfrom||m>=S.wfrom)&&(!S.wto||m<=S.wto)}
+  return(Date.now()-new Date(d))/864e5<=+S.when};
+const whenUI=()=>`<select class="sort" id="when" aria-label="Lọc theo thời gian" style="margin-left:0"><option value="">Mọi thời gian</option><option value="7">7 ngày qua</option><option value="30">30 ngày qua</option><option value="90">3 tháng qua</option><option value="180">6 tháng qua</option><option value="365">1 năm qua</option><option value="range">Chọn khoảng tháng…</option></select>${S.when==='range'?`<label class="mute" style="font-size:13px">Từ <input type="month" id="wfrom" class="sort" style="margin-left:4px" value="${esc(S.wfrom)}"></label><label class="mute" style="font-size:13px">đến <input type="month" id="wto" class="sort" style="margin-left:4px" value="${esc(S.wto)}"></label>`:''}`;
+const slugOf=id=>String(id).toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+const CT={};
+function spark(h){
+  const pts=(h||[]).filter(x=>x[1]!=null);if(pts.length<2)return '<p class="mute" style="font-size:13px">Biểu đồ số sao sẽ hiện sau vài ngày cập nhật.</p>';
+  const v=pts.map(x=>x[1]),lo=Math.min(...v),hi=Math.max(...v),W=300,H=110,X=i=>8+i*(W-16)/(pts.length-1),Y=y=>H-10-(hi===lo?.5:(y-lo)/(hi-lo))*(H-24);
+  const line=pts.map((x,i)=>`${X(i).toFixed(1)},${Y(x[1]).toFixed(1)}`).join(' ');
+  return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="Số sao từ ${k(lo)} đến ${k(hi)}"><polyline points="${line}" fill="none" stroke="#7b74ff" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><div style="display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute)"><span>${day(pts[0][0])}: ★ ${k(pts[0][1])}</span><span>${day(pts.at(-1)[0])}: ★ ${k(pts.at(-1)[1])}</span></div>`;
+}
+const cmdRow=c=>`<div class="cmd"><code>${esc(c)}</code><button class="copy" data-copy="${esc(c)}">Copy</button></div>`;
+function detail(){
+  const o=all().find(x=>slugOf(x.id)===S.xid),el=$('det');
+  if(!o){el.innerHTML='<div class="empty">Không tìm thấy mục này. Có thể nó đã bị xoá khỏi danh sách.</div>';return}
+  const d=delta(o),l=url(o.url),slug=slugOf(o.id),c=CT[slug];
+  const mp=c&&c.plugins.length?cmdRow('/plugin marketplace add '+o.repo):'';
+  el.innerHTML=`<div class="dhead"><div class="panel">
+    <div style="display:flex;gap:10px;align-items:center;justify-content:space-between"><a class="btn" href="javascript:history.back()" style="height:34px"><i class="ti ti-arrow-left" aria-hidden="true"></i>Quay lại</a>${o.kind!=null?'':stPill(o.status)}</div>
+    <h1>${esc(o.name)}</h1><p class="mute" style="font-size:14px">${esc(o.kind!=null?o.maker+' · '+o.kind:o.eco+' · '+(o.type||'')+(o.repo?' · '+o.repo:'')+(o.country?' · '+ctyName(o.country)+(o.location?' ('+o.location+')':''):''))}</p>
+    <div class="desc" style="margin-top:12px;font-size:15px">${bi(o)}</div>
+    ${tagsOf(o).length?`<div class="ctags" style="margin-top:12px">${tagsOf(o).map(t=>`<button data-tag="${esc(t)}">#${esc(t)}</button>`).join('')}</div>`:''}
+    <div class="btns" style="margin-top:14px">${l?`<a class="btn pri" href="${esc(l)}"><i class="ti ti-brand-github" aria-hidden="true"></i>Mở trên GitHub</a>`:''}</div>
+    ${mp}</div>
+    <div class="panel"><div class="ph"><h3>Số sao theo thời gian</h3></div>${o.kind!=null?'<p class="mute">Không áp dụng cho mục này.</p>':spark(o.hist)}
+    <div class="kv3"><div><small>Sao</small><b>★ ${k(o.stars)}</b></div><div><small>Tuần này</small><b style="color:${d>0?'var(--up)':d<0?'var(--down)':''}">${d?(d>0?'+':'')+k(d):'–'}</b></div><div><small>Bản mới</small><b style="font-size:14px">${day(o.lastRelease)||'–'}</b></div></div></div></div>
+    <div class="panel" id="inside">${o.kind!=null||!o.repo?'<p class="mute">Mục này không có skill hay plugin bên trong.</p>':c===undefined?'<p class="mute">Đang tải danh sách bên trong…</p>':!c?'<p class="mute">Chưa có danh sách bên trong. Script quét mỗi tuần một lần; mục mới sẽ có sau lần cập nhật tới.</p>':''}</div>`;
+  if(o.repo&&c===undefined)fetch('contents/'+slug+'.json').then(r=>r.ok?r.json():null).catch(()=>null).then(j=>{CT[slug]=j;if(S.v==='xem'&&S.xid===slug)detail()});
+  else if(c)inside(o,c,'');
+}
+function inside(o,c,q){
+  const tab=S.itab&&c[S.itab]?.length?S.itab:(c.plugins.length?'plugins':'skills'),ql=q.toLowerCase();
+  const rows=c[tab].filter(x=>!ql||(x.name+' '+x.desc+' '+(x.cat||'')).toLowerCase().includes(ql));
+  const cmd=x=>tab==='plugins'?`/plugin install ${x.name}@${c.mpName||o.repo.split('/')[1]}`:`npx skills add ${o.repo} --skill ${x.name}`;
+  $('inside').innerHTML=`<div class="ph"><h3>Bên trong</h3><span class="mute" style="font-size:13px">Cập nhật ${day(c.at)}</span></div>
+   <div class="chips">${c.plugins.length?`<button class="chip" data-itab="plugins" aria-pressed="${tab==='plugins'}">${c.plugins.length} plugin</button>`:''}${c.skills.length?`<button class="chip" data-itab="skills" aria-pressed="${tab==='skills'}">${c.skillTotal} skill</button>`:''}</div>
+   ${c[tab].length?`<input class="dsearch" id="dq" type="search" placeholder="Tìm trong ${c[tab].length} mục" value="${esc(q)}" aria-label="Tìm bên trong">`:''}
+   <div>${rows.slice(0,300).map(x=>`<div class="inrow"><span><b>${tab==='skills'?`<a href="${esc(url(o.url)+'/blob/HEAD/'+x.path.split('/').map(encodeURIComponent).join('/'))}">${esc(x.name)}</a>`:esc(x.name)}</b>${x.desc?`<p lang="en">${esc(x.desc)}</p>`:''}${x.cat?`<p>${esc(x.cat)}</p>`:''}</span><button class="copy" data-copy="${esc(cmd(x))}" title="${esc(cmd(x))}">Copy lệnh cài</button></div>`).join('')||'<p class="mute">Không có mục nào khớp.</p>'}</div>
+   ${c.skillTotal>c.skills.length&&tab==='skills'?`<p class="mute" style="font-size:13px;margin-top:8px">Đang hiện ${c.skills.length}/${c.skillTotal} skill. Xem đủ trên GitHub.</p>`:''}`;
+  const dq=$('dq');if(dq){dq.oninput=()=>{const pos=dq.selectionStart;inside(o,c,dq.value);const n=$('dq');n.focus();n.setSelectionRange(pos,pos)}}
+}
 function cmpBar(){const n=S.cmp.length;$('cmpbar').hidden=!n||S.v==='so-sanh';$('cmpn').textContent=`Đã chọn ${n}/3`}
 function keepCmp(){cmpBar()}
 function compare(){
@@ -389,6 +453,8 @@ function openForm(){const f=$('fform');f.hidden=false;$('ferr').textContent='';$
 
 document.addEventListener('click',async e=>{
   const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.copy!=null){navigator.clipboard?.writeText(t.dataset.copy).then(()=>{t.textContent='Đã copy';setTimeout(()=>t.textContent=t.classList.contains('copy')&&t.closest('.inrow')?'Copy lệnh cài':'Copy',1500)}).catch(()=>{t.textContent='Hãy chọn và copy tay'});return}
+  if(t.dataset.itab){S.itab=t.dataset.itab;const o=all().find(x=>slugOf(x.id)===S.xid);if(o&&CT[slugOf(o.id)])inside(o,CT[slugOf(o.id)],'');return}
   if(t.dataset.col){S.fcol=t.dataset.col;$('fsw').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.col===S.fcol));return}
   if(t.id==='addf'||t.id==='addf2'){openForm();return}
   if(t.id==='cmpclr'){S.cmp=[];keepCmp();persist();if(S.v!=='so-sanh')list();return}
@@ -397,7 +463,7 @@ document.addEventListener('click',async e=>{
   if(t.id==='explore'){window.open('https://github.com/helbonk/rada-ai/issues/new?labels=explore&title='+encodeURIComponent('Tìm tự động')+'&body='+encodeURIComponent('Tìm nguồn mới, skill nổi trội hoặc lạ.\nGhi thêm chủ đề muốn tìm (nếu có):\n'),'_blank','noopener');$('xmsg').hidden=false;$('xtext').textContent='Đã mở trang tạo yêu cầu trên GitHub. Bấm "Submit" ở đó; lần chạy Claude hằng tuần sẽ xử lý và đóng yêu cầu.';return}
   if(t.id==='export'){const b=new Blob([JSON.stringify({app:'rada-ai',v:1,at:new Date().toISOString(),...P},null,1)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='rada-ai-sao-luu-'+new Date().toLocaleDateString('sv')+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return}
   if(t.id==='import'){$('impf').click();return}
-  if(t.dataset.tag){S.tag=S.tag===t.dataset.tag?'':t.dataset.tag;if(['tong-quan','nguon','thu-muc','so-sanh'].includes(S.v))location.hash=S.v==='tong-quan'&&t.closest('.nr')?'#tin-hot':'#skills';else list();return}
+  if(t.dataset.tag){S.tag=S.tag===t.dataset.tag?'':t.dataset.tag;if(['tong-quan','nguon','thu-muc','so-sanh','xem'].includes(S.v))location.hash=S.v==='tong-quan'&&t.closest('.nr')?'#tin-hot':'#skills';else list();return}
   if(t.dataset.st){S.st=t.dataset.st;location.hash='#skills';return}
   if(t.dataset.eco){S.eco=t.dataset.eco;list();return}
   if(t.id==='clr'){S.st='';list();return}
@@ -413,6 +479,9 @@ document.addEventListener('click',async e=>{
 document.addEventListener('change',e=>{
   const t=e.target;
   if(t.id==='sort'){S.sort=t.value;list();return}
+  if(t.id==='when'){S.when=t.value;list();return}
+  if(t.id==='cty'){S.cty=t.value;list();return}
+  if(t.id==='wfrom'||t.id==='wto'){S[t.id]=t.value;list();return}
   if(t.id==='impf'){const f=t.files[0];if(!f)return;f.text().then(x=>{const d=JSON.parse(x);if(d.app!=='rada-ai'||typeof d.u!=='object')throw 0;
     P.u={...P.u,...d.u};const names=new Set(P.folders.map(f=>f.id));P.folders=[...P.folders,...(d.folders||[]).filter(f=>f&&f.id&&!names.has(f.id)).map(f=>({id:String(f.id),name:String(f.name).slice(0,40),color:String(f.color),at:String(f.at||'')}))];
     persist();apply();$('impmsg').textContent='Đã nhập bản sao lưu.';$('impmsg').style.color='var(--up)'}).catch(()=>{$('impmsg').textContent='File không đúng định dạng sao lưu của Ra-đa AI.';$('impmsg').style.color='var(--down)'});t.value='';return}
@@ -439,7 +508,7 @@ function quickFolder(c){
   save(c.dataset.c,c.dataset.id,{folder:f.id});render();
   const nb=document.querySelector(`.card[data-id="${CSS.escape(c.dataset.id)}"] .saved`);if(nb){nb.textContent='Đã xếp vào '+f.name;nb.style.color=''}
 }
-$('q').addEventListener('input',e=>{S.q=e.target.value;if(['tong-quan','nguon','thu-muc','so-sanh'].includes(S.v)&&S.q)location.hash='#skills';else render()});
+$('q').addEventListener('input',e=>{S.q=e.target.value;if(['tong-quan','nguon','thu-muc','so-sanh','xem'].includes(S.v)&&S.q)location.hash='#skills';else render()});
 window.addEventListener('hashchange',route);
 { // tên mục hiện khi rê chuột hoặc dùng phím Tab trên thanh menu trái (thanh này cuộn được nên không dùng tooltip CSS)
   const tip=document.createElement('div');tip.className='tip';tip.hidden=true;tip.setAttribute('aria-hidden','true');document.body.append(tip);
@@ -456,7 +525,7 @@ function apply(){
   for(const o of all()){const u=P.u[o.id]||{};o.rating=u.rating||0;o.note=u.note||'';o.folder=u.folder||'';o.follow=u.follow??!!o.starred}
   buildFolders();S.ok=1;route();
 }
-const fail=m=>{$('upd').textContent='Chưa tải được';$('v-home').hidden=true;$('v-src').hidden=true;$('v-cmp').hidden=true;$('v-list').hidden=false;$('chips').innerHTML='';$('tags').innerHTML='';$('list').innerHTML=`<div class="empty">${m}</div>`};
+const fail=m=>{$('upd').textContent='Chưa tải được';$('v-home').hidden=true;$('v-src').hidden=true;$('v-cmp').hidden=true;$('v-det').hidden=true;$('v-list').hidden=false;$('chips').innerHTML='';$('tags').innerHTML='';$('list').innerHTML=`<div class="empty">${m}</div>`};
 (async()=>{
   try{
     const r=await fetch('data.json?'+Date.now());if(!r.ok)throw new Error(r.status);
