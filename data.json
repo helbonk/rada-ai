@@ -9,7 +9,7 @@
    "descVi": "Quy trình code trọn bộ chạy bằng skill: đặc tả, lên plan, TDD, review.",
    "eco": "Claude",
    "type": "Plugin",
-   "stars": 336229,
+   "stars": 336657,
    "starsPrev": 334902,
    "found": "2026-12-09",
    "status": "hot",
@@ -43,12 +43,16 @@
     [
      "2026-12-11",
      336229
+    ],
+    [
+     "2026-12-12",
+     336657
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-11T00:51:00Z",
-   "lastRelease": "2026-11-03T22:17:54Z",
-   "checked": "2026-12-11",
+   "pushed": "2026-12-12T00:33:23Z",
+   "lastRelease": "2026-12-12T00:03:32Z",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-10-09T19:45:18Z",
@@ -71,7 +75,7 @@
    "descVi": "Bộ skill chính thức của Anthropic: docx, pptx, xlsx, pdf, skill-creator, frontend-design.",
    "eco": "Claude",
    "type": "Skill",
-   "stars": 206958,
+   "stars": 207260,
    "starsPrev": 205823,
    "found": "2026-12-09",
    "status": "hot",
@@ -105,12 +109,16 @@
     [
      "2026-12-11",
      206958
+    ],
+    [
+     "2026-12-12",
+     207260
     ]
    ],
    "source": "config",
    "pushed": "2026-12-04T17:29:03Z",
    "lastRelease": null,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-09-22T15:53:31Z",
@@ -133,7 +141,7 @@
    "descVi": "Skill thực chiến của một kỹ sư, giúp agent viết code chất lượng hơn.",
    "eco": "Claude",
    "type": "Skill",
-   "stars": 344758,
+   "stars": 345343,
    "starsPrev": 342727,
    "found": "2026-12-09",
    "status": "hot",
@@ -164,12 +172,16 @@
     [
      "2026-12-11",
      344758
+    ],
+    [
+     "2026-12-12",
+     345343
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-10T09:16:14Z",
+   "pushed": "2026-12-12T09:21:12Z",
    "lastRelease": "2026-10-29T10:27:41Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-02-03T11:15:53Z",
@@ -192,7 +204,7 @@
    "descVi": "Kho tổng hợp skill, agent, lệnh và MCP cho Claude Code.",
    "eco": "Claude",
    "type": "Plugin",
-   "stars": 321103,
+   "stars": 321569,
    "starsPrev": 319291,
    "found": "2026-12-09",
    "status": "hot",
@@ -226,12 +238,16 @@
     [
      "2026-12-11",
      321103
+    ],
+    [
+     "2026-12-12",
+     321569
     ]
    ],
    "source": "config",
    "pushed": "2026-12-10T04:25:46Z",
    "lastRelease": "2026-10-01T23:00:36Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-01-18T00:51:51Z",
@@ -254,7 +270,7 @@
    "descVi": "Danh bạ plugin chính thức do Anthropic quản lý, gồm plugin của hãng, đối tác và cộng đồng đã duyệt.",
    "eco": "Claude",
    "type": "Marketplace",
-   "stars": 49624,
+   "stars": 49686,
    "starsPrev": 49424,
    "found": "2026-12-09",
    "status": "on",
@@ -282,12 +298,16 @@
     [
      "2026-12-11",
      49624
+    ],
+    [
+     "2026-12-12",
+     49686
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-11T06:07:42Z",
+   "pushed": "2026-12-12T04:07:03Z",
    "lastRelease": null,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-11-20T18:36:20Z",
@@ -310,7 +330,7 @@
    "descVi": "Plugin cho dân văn phòng: bán hàng, tài chính, pháp lý, năng suất.",
    "eco": "Claude",
    "type": "Plugin",
-   "stars": 37883,
+   "stars": 37926,
    "starsPrev": 37740,
    "found": "2026-12-09",
    "status": "on",
@@ -340,12 +360,16 @@
     [
      "2026-12-11",
      37883
+    ],
+    [
+     "2026-12-12",
+     37926
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-10T23:40:14Z",
+   "pushed": "2026-12-11T16:28:38Z",
    "lastRelease": null,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-01-23T20:11:54Z",
@@ -368,7 +392,7 @@
    "descVi": "Skill kỹ thuật chuẩn sản xuất cho agent lập trình, kèm lệnh dùng trong Antigravity.",
    "eco": "Chung",
    "type": "Skill",
-   "stars": 124122,
+   "stars": 124290,
    "starsPrev": 123514,
    "found": "2026-12-09",
    "status": "on",
@@ -400,12 +424,16 @@
     [
      "2026-12-11",
      124122
+    ],
+    [
+     "2026-12-12",
+     124290
     ]
    ],
    "source": "config",
    "pushed": "2026-12-03T05:46:19Z",
    "lastRelease": "2026-12-03T05:46:21Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-02-15T20:20:26Z",
@@ -428,7 +456,7 @@
    "descVi": "Bắt Claude nói ngắn kiểu \"người tiền sử\" để giảm khoảng 65% token.",
    "eco": "Claude",
    "type": "Skill",
-   "stars": 126128,
+   "stars": 126295,
    "starsPrev": 125597,
    "found": "2026-12-09",
    "status": "on",
@@ -455,12 +483,16 @@
     [
      "2026-12-11",
      126128
+    ],
+    [
+     "2026-12-12",
+     126295
     ]
    ],
    "source": "config",
    "pushed": "2026-12-08T21:35:11Z",
    "lastRelease": "2026-11-30T05:32:43Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-04-04T10:03:00Z",
@@ -483,7 +515,7 @@
    "descVi": "Giúp agent làm giao diện web và mobile trông chuyên nghiệp.",
    "eco": "Chung",
    "type": "Skill",
-   "stars": 162390,
+   "stars": 162807,
    "starsPrev": 161073,
    "found": "2026-12-09",
    "status": "hot",
@@ -513,12 +545,16 @@
     [
      "2026-12-11",
      162390
+    ],
+    [
+     "2026-12-12",
+     162807
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-10T07:06:18Z",
+   "pushed": "2026-12-12T04:07:23Z",
    "lastRelease": "2026-08-13T17:10:40Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-11-30T11:36:31Z",
@@ -541,7 +577,7 @@
    "descVi": "Hơn 190 skill và plugin cho Claude Code, Claude Desktop và Agent SDK.",
    "eco": "Claude",
    "type": "Skill",
-   "stars": 31169,
+   "stars": 31192,
    "starsPrev": 31059,
    "found": "2026-12-09",
    "status": "on",
@@ -573,12 +609,16 @@
     [
      "2026-12-11",
      31169
+    ],
+    [
+     "2026-12-12",
+     31192
     ]
    ],
    "source": "config",
    "pushed": "2026-12-05T05:05:04Z",
    "lastRelease": "2026-12-03T05:15:55Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-10-19T04:04:05Z",
@@ -601,7 +641,7 @@
    "descVi": "Tổng hợp những gì Reddit, X, Hacker News, GitHub bàn về một chủ đề trong 30 ngày qua.",
    "eco": "Chung",
    "type": "Skill",
-   "stars": 83406,
+   "stars": 83682,
    "starsPrev": 82294,
    "found": "2026-12-09",
    "status": "hot",
@@ -633,12 +673,16 @@
     [
      "2026-12-11",
      83406
+    ],
+    [
+     "2026-12-12",
+     83682
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-11T06:36:00Z",
+   "pushed": "2026-12-12T06:32:51Z",
    "lastRelease": "2026-12-10T04:35:51Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-01-23T20:37:37Z",
@@ -661,7 +705,7 @@
    "descVi": "Lên kế hoạch bằng file markdown để agent làm việc dài hơi không lạc hướng.",
    "eco": "Claude",
    "type": "Skill",
-   "stars": 28494,
+   "stars": 28523,
    "starsPrev": 28434,
    "found": "2026-12-09",
    "status": "on",
@@ -669,9 +713,9 @@
     "lập kế hoạch",
     "bộ nhớ",
     "code",
+    "kiểm thử",
     "tài liệu",
-    "agent",
-    "marketplace"
+    "agent"
    ],
    "tagsAI": [
     "lập kế hoạch",
@@ -693,17 +737,21 @@
     [
      "2026-12-11",
      28494
+    ],
+    [
+     "2026-12-12",
+     28523
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-09T19:55:25Z",
-   "lastRelease": "2026-12-09T19:55:27Z",
-   "checked": "2026-12-11",
+   "pushed": "2026-12-12T10:24:09Z",
+   "lastRelease": "2026-12-12T10:24:11Z",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-01-03T07:37:28Z",
-   "descEn": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
-   "descSrc": "Persistent file-based planning for AI coding agents and long-running tasks. Crash-proof markdown plans, session recovery after /clear and compaction, per-turn re-injection against context rot, deterministic completion gate. Manus-style. Install from npm, the Claude Code plugin marketplace, or npx skills. Codex, Cursor, OpenCode, 60+ agents.",
+   "descEn": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
+   "descSrc": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
    "location": "Berlin",
    "country": "DE",
    "counts": {
@@ -721,7 +769,7 @@
    "descVi": "Đặc tả, lên kế hoạch và làm tính năng phần mềm ngay trong Gemini CLI.",
    "eco": "Gemini",
    "type": "Extension",
-   "stars": 3873,
+   "stars": 3879,
    "starsPrev": 3859,
    "found": "2026-12-09",
    "status": "on",
@@ -749,12 +797,16 @@
     [
      "2026-12-11",
      3873
+    ],
+    [
+     "2026-12-12",
+     3879
     ]
    ],
    "source": "config",
    "pushed": "2026-09-01T22:58:24Z",
    "lastRelease": "2026-03-11T15:33:13Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-12-17T03:25:48Z",
@@ -777,7 +829,7 @@
    "descVi": "Tạo và sửa ảnh bằng mô hình Nano Banana từ Gemini CLI.",
    "eco": "Gemini",
    "type": "Extension",
-   "stars": 1144,
+   "stars": 1147,
    "starsPrev": 1136,
    "found": "2026-12-09",
    "status": "on",
@@ -803,12 +855,16 @@
     [
      "2026-12-11",
      1144
+    ],
+    [
+     "2026-12-12",
+     1147
     ]
    ],
    "source": "config",
    "pushed": "2026-06-25T01:30:32Z",
    "lastRelease": "2026-03-07T01:20:58Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-09-19T21:08:55Z",
@@ -867,7 +923,7 @@
    "descVi": "Skill và plugin chính thức của Google (Cloud, Firebase, BigQuery…), cài được vào Antigravity.",
    "eco": "Antigravity",
    "type": "Plugin",
-   "stars": 25948,
+   "stars": 25988,
    "starsPrev": 25808,
    "found": "2026-12-09",
    "status": "on",
@@ -897,12 +953,16 @@
     [
      "2026-12-11",
      25948
+    ],
+    [
+     "2026-12-12",
+     25988
     ]
    ],
    "source": "config",
-   "pushed": "2026-12-11T10:17:43Z",
+   "pushed": "2026-12-11T21:51:25Z",
    "lastRelease": null,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-03-31T19:02:20Z",
@@ -925,7 +985,7 @@
    "descVi": "Bộ skill mẫu cho Antigravity: định dạng git, tạo template, dựng khung code.",
    "eco": "Antigravity",
    "type": "Skill",
-   "stars": 634,
+   "stars": 635,
    "starsPrev": 634,
    "found": "2026-12-09",
    "status": "on",
@@ -953,12 +1013,16 @@
     [
      "2026-12-11",
      634
+    ],
+    [
+     "2026-12-12",
+     635
     ]
    ],
    "source": "config",
    "pushed": "2026-06-27T10:46:39Z",
    "lastRelease": null,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-01-14T10:40:18Z",
@@ -981,7 +1045,7 @@
    "descVi": "Skill cho Codex và ChatGPT.",
    "eco": "GPT",
    "type": "Skill",
-   "stars": 29442,
+   "stars": 29458,
    "starsPrev": 29389,
    "found": "2026-12-09",
    "status": "on",
@@ -1010,12 +1074,16 @@
     [
      "2026-12-11",
      29442
+    ],
+    [
+     "2026-12-12",
+     29458
     ]
    ],
    "source": "config",
    "pushed": "2026-10-28T17:31:41Z",
    "lastRelease": null,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-11-25T06:25:42Z",
@@ -1038,7 +1106,7 @@
    "descVi": "Đặc tả chuẩn mở Agent Skills (SKILL.md) mà Claude, Codex, Antigravity cùng dùng.",
    "eco": "Chung",
    "type": "Chuẩn",
-   "stars": 28068,
+   "stars": 28077,
    "starsPrev": 27994,
    "found": "2026-12-09",
    "status": "on",
@@ -1068,12 +1136,16 @@
     [
      "2026-12-11",
      28068
+    ],
+    [
+     "2026-12-12",
+     28077
     ]
    ],
    "source": "config",
    "pushed": "2026-11-04T19:47:27Z",
    "lastRelease": null,
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2025-12-16T15:47:19Z",
@@ -1096,7 +1168,7 @@
    "descVi": "Lệnh \"npx skills add\" cài một skill vào Claude Code, Antigravity và các agent khác.",
    "eco": "Chung",
    "type": "Công cụ",
-   "stars": 43201,
+   "stars": 43309,
    "starsPrev": 42827,
    "found": "2026-12-09",
    "status": "on",
@@ -1125,12 +1197,16 @@
     [
      "2026-12-11",
      43201
+    ],
+    [
+     "2026-12-12",
+     43309
     ]
    ],
    "source": "config",
    "pushed": "2026-12-11T04:30:39Z",
    "lastRelease": "2026-12-04T03:27:48Z",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "starred": false,
    "lists": [],
    "created": "2026-01-14T21:31:18Z",
@@ -1236,12 +1312,12 @@
    "name": "rust-anything",
    "url": "https://github.com/erkamyaman/rust-anything",
    "desc": "Viết lại ứng dụng của bạn trong Rust, từng phần một, đối chiếu với bản gốc ở mỗi bước. Hoạt động với TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell và Swift.",
-   "stars": 16056,
-   "pushed": "2026-12-11T09:41:41Z",
+   "stars": 16265,
+   "pushed": "2026-12-11T20:23:18Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-08",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "MCP",
@@ -1263,6 +1339,10 @@
     [
      "2026-12-11",
      16056
+    ],
+    [
+     "2026-12-12",
+     16265
     ]
    ],
    "starsPrev": 15201,
@@ -1374,12 +1454,12 @@
    "name": "fast-anything",
    "url": "https://github.com/EL4CTEO/fast-anything",
    "desc": "Đừng viết lại nó trong Rust. Viết lại 5% chậm: lập hồ sơ ứng dụng của bạn, chuyển các chức năng nóng bằng tác nhân mã hóa của bạn, chứng minh chúng hoạt động giống nhau.",
-   "stars": 7249,
-   "pushed": "2026-12-09T23:38:27Z",
+   "stars": 7319,
+   "pushed": "2026-12-12T00:39:21Z",
    "eco": "Chung",
    "type": "Plugin",
    "found": "2026-12-08",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -1401,6 +1481,10 @@
     [
      "2026-12-11",
      7249
+    ],
+    [
+     "2026-12-12",
+     7319
     ]
    ],
    "starsPrev": 7035,
@@ -1469,12 +1553,12 @@
    "name": "opengame",
    "url": "https://github.com/nexu-io/opengame",
    "desc": "Super Game Agent — vận chuyển trò chơi trị giá 100 nghìn đô la đầu tiên của bạn bằng AI. Unity & Unreal dành cho hơn 20 tác nhân mã hóa (Claude Code, Codex, DeepSeek) với hơn 100 trò chơi lan truyền để phối lại. Xuất bản 3D và trò chơi nhỏ lên TapTap, WeChat, Douyin, Telegram & itch.io cũng như quảng cáo có thể chơi được lên 9 mạng (AppLovin, Meta, TikTok, v.v.).",
-   "stars": 6679,
-   "pushed": "2026-12-11T11:55:52Z",
+   "stars": 6750,
+   "pushed": "2026-12-12T12:06:29Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-08",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -1498,6 +1582,10 @@
     [
      "2026-12-11",
      6679
+    ],
+    [
+     "2026-12-12",
+     6750
     ]
    ],
    "starsPrev": 6235,
@@ -1569,14 +1657,18 @@
    "name": "100x-engineer-skill",
    "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
    "desc": "100x là một kỹ năng của một cựu kỹ sư Con trỏ nhằm biến lời nhắc thành mã đã được xác minh chính thức, sẵn sàng cho sản xuất",
-   "stars": 6128,
-   "pushed": "2026-12-10T16:46:59Z",
+   "stars": 6304,
+   "pushed": "2026-12-11T21:54:12Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-08",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
-   "tags": [],
+   "tags": [
+    "code",
+    "review code",
+    "kiểm thử"
+   ],
    "hist": [
     [
      "2026-12-08",
@@ -1593,6 +1685,10 @@
     [
      "2026-12-11",
      6128
+    ],
+    [
+     "2026-12-12",
+     6304
     ]
    ],
    "starsPrev": 5536,
@@ -2063,13 +2159,13 @@
    "repo": "danielwh2/sprite-stacking",
    "name": "sprite-stacking",
    "url": "https://github.com/danielwh2/sprite-stacking",
-   "stars": 2251,
-   "pushed": "2026-11-28T19:43:57Z",
+   "stars": 2302,
+   "pushed": "2026-12-11T22:18:44Z",
    "created": "2026-11-20T14:32:43Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "game"
@@ -2086,10 +2182,14 @@
     [
      "2026-12-11",
      2251
+    ],
+    [
+     "2026-12-12",
+     2302
     ]
    ],
    "starsPrev": 2063,
-   "status": "moi",
+   "status": "hot",
    "location": "",
    "country": "",
    "descEn": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
@@ -2110,13 +2210,13 @@
    "repo": "sybil-solutions/skill-distill",
    "name": "skill-distill",
    "url": "https://github.com/sybil-solutions/skill-distill",
-   "stars": 1435,
+   "stars": 1451,
    "pushed": "2026-11-21T03:48:01Z",
    "created": "2026-11-21T01:43:00Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [],
    "hist": [
@@ -2131,10 +2231,14 @@
     [
      "2026-12-11",
      1435
+    ],
+    [
+     "2026-12-12",
+     1451
     ]
    ],
    "starsPrev": 1402,
-   "status": "moi",
+   "status": "hot",
    "location": "United States of America",
    "country": "US",
    "descEn": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
@@ -2155,13 +2259,13 @@
    "repo": "erkamyaman/safe-anything",
    "name": "safe-anything",
    "url": "https://github.com/erkamyaman/safe-anything",
-   "stars": 1123,
-   "pushed": "2026-12-11T09:54:39Z",
+   "stars": 1138,
+   "pushed": "2026-12-11T20:24:34Z",
    "created": "2026-11-22T16:44:10Z",
    "eco": "Chung",
    "type": "Plugin",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "review code",
@@ -2181,10 +2285,14 @@
     [
      "2026-12-11",
      1123
+    ],
+    [
+     "2026-12-12",
+     1138
     ]
    ],
    "starsPrev": 1071,
-   "status": "moi",
+   "status": "hot",
    "location": "Istanbul 🇹🇷",
    "country": "TR",
    "descEn": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.",
@@ -2205,13 +2313,13 @@
    "repo": "Moh4696/inkworks-skill",
    "name": "inkworks-skill",
    "url": "https://github.com/Moh4696/inkworks-skill",
-   "stars": 980,
+   "stars": 996,
    "pushed": "2026-11-25T13:53:35Z",
    "created": "2026-11-25T09:26:33Z",
    "eco": "Claude",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "giáo dục"
@@ -2228,10 +2336,14 @@
     [
      "2026-12-11",
      980
+    ],
+    [
+     "2026-12-12",
+     996
     ]
    ],
    "starsPrev": 933,
-   "status": "moi",
+   "status": "hot",
    "location": "",
    "country": "",
    "descEn": "Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
@@ -2252,13 +2364,13 @@
    "repo": "SamuelZ12/research-sources",
    "name": "research-sources",
    "url": "https://github.com/SamuelZ12/research-sources",
-   "stars": 797,
-   "pushed": "2026-12-10T06:29:11Z",
+   "stars": 800,
+   "pushed": "2026-12-12T02:46:44Z",
    "created": "2026-11-20T19:03:35Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "tìm kiếm web",
@@ -2276,6 +2388,10 @@
     [
      "2026-12-11",
      797
+    ],
+    [
+     "2026-12-12",
+     800
     ]
    ],
    "starsPrev": 788,
@@ -2286,7 +2402,7 @@
    "descVi": "Cho phép các tác nhân AI đọc những gì tìm kiếm trên web bỏ lỡ trên X, Reddit và hơn thế nữa",
    "descSrc": "Lets AI agents read what web search misses on X, Reddit and more",
    "desc": "Cho phép các tác nhân AI đọc những gì tìm kiếm trên web bỏ lỡ trên X, Reddit và hơn thế nữa",
-   "lastRelease": "2026-12-09T06:37:11Z",
+   "lastRelease": "2026-12-12T02:48:13Z",
    "starred": false,
    "lists": [],
    "counts": {
@@ -2300,13 +2416,13 @@
    "repo": "scrolltide/ai-studio-skill",
    "name": "ai-studio-skill",
    "url": "https://github.com/scrolltide/ai-studio-skill",
-   "stars": 1223,
+   "stars": 1279,
    "pushed": "2026-12-03T12:30:00Z",
    "created": "2026-11-23T15:23:25Z",
    "eco": "Claude",
    "type": "Plugin",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -2326,10 +2442,14 @@
     [
      "2026-12-11",
      1223
+    ],
+    [
+     "2026-12-12",
+     1279
     ]
    ],
    "starsPrev": 782,
-   "status": "moi",
+   "status": "hot",
    "location": "",
    "country": "",
    "descEn": "Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.",
@@ -2350,13 +2470,13 @@
    "repo": "erkamyaman/rea-games",
    "name": "rea-games",
    "url": "https://github.com/erkamyaman/rea-games",
-   "stars": 789,
-   "pushed": "2026-12-11T08:45:42Z",
+   "stars": 807,
+   "pushed": "2026-12-11T22:45:51Z",
    "created": "2026-11-25T06:44:20Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "kiểm thử",
@@ -2375,10 +2495,14 @@
     [
      "2026-12-11",
      789
+    ],
+    [
+     "2026-12-12",
+     807
     ]
    ],
    "starsPrev": 743,
-   "status": "moi",
+   "status": "hot",
    "location": "Istanbul 🇹🇷",
    "country": "TR",
    "descEn": "Reverse-engineer any game, rebuild it in any engine (web, Rust, Godot) and prove the rebuild plays the same, frame by frame. Behavior specs in the open GAME.md format.",
@@ -2399,13 +2523,13 @@
    "repo": "JamesDimachkie/make-the-film",
    "name": "make-the-film",
    "url": "https://github.com/JamesDimachkie/make-the-film",
-   "stars": 783,
+   "stars": 796,
    "pushed": "2026-12-06T20:08:09Z",
    "created": "2026-11-29T06:56:33Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -2424,10 +2548,14 @@
     [
      "2026-12-11",
      783
+    ],
+    [
+     "2026-12-12",
+     796
     ]
    ],
    "starsPrev": 734,
-   "status": "moi",
+   "status": "hot",
    "location": "",
    "country": "",
    "descEn": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
@@ -2448,13 +2576,13 @@
    "repo": "mocasus/unprompted",
    "name": "unprompted",
    "url": "https://github.com/mocasus/unprompted",
-   "stars": 727,
+   "stars": 728,
    "pushed": "2026-12-05T14:11:12Z",
    "created": "2026-11-29T15:09:21Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -2475,6 +2603,10 @@
     [
      "2026-12-11",
      727
+    ],
+    [
+     "2026-12-12",
+     728
     ]
    ],
    "starsPrev": 720,
@@ -2499,13 +2631,13 @@
    "repo": "blotato/contentskills",
    "name": "contentskills",
    "url": "https://github.com/blotato/contentskills",
-   "stars": 657,
-   "pushed": "2026-12-11T04:49:52Z",
+   "stars": 686,
+   "pushed": "2026-12-12T05:04:56Z",
    "created": "2026-11-21T17:15:13Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "video",
@@ -2526,10 +2658,14 @@
     [
      "2026-12-11",
      657
+    ],
+    [
+     "2026-12-12",
+     686
     ]
    ],
    "starsPrev": 585,
-   "status": "moi",
+   "status": "hot",
    "location": "",
    "country": "",
    "descEn": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
@@ -2850,13 +2986,13 @@
    "repo": "mankidev/antialgorithm",
    "name": "antialgorithm",
    "url": "https://github.com/mankidev/antialgorithm",
-   "stars": 1346,
+   "stars": 1357,
    "pushed": "2026-12-02T15:47:28Z",
    "created": "2026-11-14T09:48:23Z",
    "eco": "Chung",
    "type": "Plugin",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "quét quá khứ",
    "tags": [
     "thiết kế UI",
@@ -2874,10 +3010,14 @@
     [
      "2026-12-11",
      1346
+    ],
+    [
+     "2026-12-12",
+     1357
     ]
    ],
    "starsPrev": 1317,
-   "status": "moi",
+   "status": "hot",
    "location": "",
    "country": "",
    "descEn": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
@@ -2974,13 +3114,13 @@
    "repo": "boringmarketer/boring-marketing-skills",
    "name": "boring-marketing-skills",
    "url": "https://github.com/boringmarketer/boring-marketing-skills",
-   "stars": 1035,
+   "stars": 1041,
    "pushed": "2026-11-17T22:53:58Z",
    "created": "2026-11-16T15:09:46Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "quét quá khứ",
    "tags": [
     "viết lách",
@@ -3001,6 +3141,10 @@
     [
      "2026-12-11",
      1035
+    ],
+    [
+     "2026-12-12",
+     1041
     ]
    ],
    "starsPrev": 1014,
@@ -3025,13 +3169,13 @@
    "repo": "kociden/sakurai-skill",
    "name": "sakurai-skill",
    "url": "https://github.com/kociden/sakurai-skill",
-   "stars": 845,
+   "stars": 849,
    "pushed": "2026-11-12T21:41:59Z",
    "created": "2026-11-12T15:54:56Z",
    "eco": "Claude",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "quét quá khứ",
    "tags": [
     "thiết kế UI",
@@ -3049,6 +3193,10 @@
     [
      "2026-12-11",
      845
+    ],
+    [
+     "2026-12-12",
+     849
     ]
    ],
    "starsPrev": 836,
@@ -3073,13 +3221,13 @@
    "repo": "petergyang/video-explainer",
    "name": "video-explainer",
    "url": "https://github.com/petergyang/video-explainer",
-   "stars": 841,
+   "stars": 845,
    "pushed": "2026-11-25T18:00:55Z",
    "created": "2026-11-15T21:58:32Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "quét quá khứ",
    "tags": [
     "code",
@@ -3097,6 +3245,10 @@
     [
      "2026-12-11",
      841
+    ],
+    [
+     "2026-12-12",
+     845
     ]
    ],
    "starsPrev": 823,
@@ -3121,13 +3273,13 @@
    "repo": "hovocope135-tech/DSH-projects",
    "name": "DSH-projects",
    "url": "https://github.com/hovocope135-tech/DSH-projects",
-   "stars": 774,
-   "pushed": "2026-12-11T10:04:59Z",
+   "stars": 780,
+   "pushed": "2026-12-11T12:23:49Z",
    "created": "2026-11-17T07:42:18Z",
    "eco": "Claude",
    "type": "Plugin",
    "found": "2026-12-09",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "quét quá khứ",
    "tags": [
     "bộ nhớ"
@@ -3144,10 +3296,14 @@
     [
      "2026-12-11",
      774
+    ],
+    [
+     "2026-12-12",
+     780
     ]
    ],
    "starsPrev": 738,
-   "status": "moi",
+   "status": "hot",
    "location": "",
    "country": "CN",
    "descEn": "探索人与 AI 的最佳协作方式 · Exploring the best way for people and AI to work together. DSH-projects is an open-source plugin for DeepSeek Harness: state a goal in one sentence, it asks what is unclear, runs the tasks in parallel, and brings finished work back to you.",
@@ -3168,13 +3324,13 @@
    "repo": "Misakago/langcore-live2d-studio",
    "name": "langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "stars": 2339,
-   "pushed": "2026-12-11T09:28:44Z",
+   "stars": 2801,
+   "pushed": "2026-12-12T12:15:14Z",
    "created": "2026-12-09T12:17:22Z",
    "eco": "Gemini",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "thiết kế UI",
@@ -3191,6 +3347,10 @@
     [
      "2026-12-11",
      2339
+    ],
+    [
+     "2026-12-12",
+     2801
     ]
    ],
    "starsPrev": 1063,
@@ -3215,13 +3375,13 @@
    "repo": "sidharthrajaram/walle",
    "name": "walle",
    "url": "https://github.com/sidharthrajaram/walle",
-   "stars": 592,
-   "pushed": "2026-12-04T21:41:55Z",
+   "stars": 604,
+   "pushed": "2026-12-12T04:26:49Z",
    "created": "2026-12-01T21:06:56Z",
    "eco": "Chung",
    "type": "Extension",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code"
@@ -3234,6 +3394,10 @@
     [
      "2026-12-11",
      592
+    ],
+    [
+     "2026-12-12",
+     604
     ]
    ],
    "starsPrev": 587,
@@ -3244,7 +3408,7 @@
    "descVi": "Dọn dẹp các tác nhân mã hóa của bạn như Claude Code và Codex. Tiện ích, kỹ năng và phần mở rộng thanh menu hoàn toàn cục bộ.",
    "descSrc": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
    "desc": "Dọn dẹp các tác nhân mã hóa của bạn như Claude Code và Codex. Tiện ích, kỹ năng và phần mở rộng thanh menu hoàn toàn cục bộ.",
-   "lastRelease": "2026-12-04T21:41:56Z",
+   "lastRelease": "2026-12-12T02:51:20Z",
    "starred": false,
    "lists": [],
    "counts": {
@@ -3258,13 +3422,13 @@
    "repo": "itsthecsguy/ratchet",
    "name": "ratchet",
    "url": "https://github.com/itsthecsguy/ratchet",
-   "stars": 516,
+   "stars": 528,
    "pushed": "2026-12-09T22:04:18Z",
    "created": "2026-11-28T03:22:29Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code"
@@ -3277,6 +3441,10 @@
     [
      "2026-12-11",
      516
+    ],
+    [
+     "2026-12-12",
+     528
     ]
    ],
    "starsPrev": 500,
@@ -3301,13 +3469,13 @@
    "repo": "Nyxera0x/blueprint",
    "name": "blueprint",
    "url": "https://github.com/Nyxera0x/blueprint",
-   "stars": 478,
+   "stars": 489,
    "pushed": "2026-11-24T12:23:57Z",
    "created": "2026-11-24T12:23:48Z",
    "eco": "Claude",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "lập kế hoạch"
@@ -3320,6 +3488,10 @@
     [
      "2026-12-11",
      478
+    ],
+    [
+     "2026-12-12",
+     489
     ]
    ],
    "starsPrev": 467,
@@ -3344,13 +3516,13 @@
    "repo": "sakuraoxo-clio/weiyu-vibevideo-skills",
    "name": "weiyu-vibevideo-skills",
    "url": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
-   "stars": 495,
+   "stars": 505,
    "pushed": "2026-12-05T20:53:20Z",
    "created": "2026-12-05T17:10:52Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "video"
@@ -3363,6 +3535,10 @@
     [
      "2026-12-11",
      495
+    ],
+    [
+     "2026-12-12",
+     505
     ]
    ],
    "starsPrev": 461,
@@ -3387,13 +3563,13 @@
    "repo": "agnogad/ohmyrust",
    "name": "ohmyrust",
    "url": "https://github.com/agnogad/ohmyrust",
-   "stars": 471,
+   "stars": 503,
    "pushed": "2026-12-11T09:16:00Z",
    "created": "2026-12-05T20:30:32Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code"
@@ -3406,6 +3582,10 @@
     [
      "2026-12-11",
      471
+    ],
+    [
+     "2026-12-12",
+     503
     ]
    ],
    "starsPrev": 387,
@@ -3430,13 +3610,13 @@
    "repo": "boracomet/go-anything",
    "name": "go-anything",
    "url": "https://github.com/boracomet/go-anything",
-   "stars": 407,
-   "pushed": "2026-12-07T20:56:37Z",
+   "stars": 439,
+   "pushed": "2026-12-12T07:50:10Z",
    "created": "2026-12-02T15:53:40Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "MCP",
@@ -3450,6 +3630,10 @@
     [
      "2026-12-11",
      407
+    ],
+    [
+     "2026-12-12",
+     439
     ]
    ],
    "starsPrev": 381,
@@ -3480,7 +3664,7 @@
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -3496,6 +3680,10 @@
     ],
     [
      "2026-12-11",
+     361
+    ],
+    [
+     "2026-12-12",
      361
     ]
    ],
@@ -3521,13 +3709,13 @@
    "repo": "Butter-Creatives/wrap-anything",
    "name": "wrap-anything",
    "url": "https://github.com/Butter-Creatives/wrap-anything",
-   "stars": 391,
+   "stars": 396,
    "pushed": "2026-12-09T06:06:11Z",
    "created": "2026-11-30T13:09:34Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -3543,6 +3731,10 @@
     [
      "2026-12-11",
      391
+    ],
+    [
+     "2026-12-12",
+     396
     ]
    ],
    "starsPrev": 354,
@@ -3567,13 +3759,13 @@
    "repo": "eust-w/open-robotics-plugin",
    "name": "open-robotics-plugin",
    "url": "https://github.com/eust-w/open-robotics-plugin",
-   "stars": 321,
+   "stars": 323,
    "pushed": "2026-12-06T22:24:19Z",
    "created": "2026-11-25T17:42:27Z",
    "eco": "Chung",
    "type": "Plugin",
    "found": "2026-12-10",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "lập kế hoạch"
@@ -3586,6 +3778,10 @@
     [
      "2026-12-11",
      321
+    ],
+    [
+     "2026-12-12",
+     323
     ]
    ],
    "starsPrev": 319,
@@ -4099,13 +4295,13 @@
    "repo": "maobao-ai/banana3-25d-parallax",
    "name": "banana3-25d-parallax",
    "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-   "stars": 758,
+   "stars": 974,
    "pushed": "2026-12-11T01:07:39Z",
    "created": "2026-12-09T16:31:18Z",
    "eco": "Antigravity",
    "type": "Skill",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "ảnh"
@@ -4114,6 +4310,10 @@
     [
      "2026-12-11",
      758
+    ],
+    [
+     "2026-12-12",
+     974
     ]
    ],
    "starsPrev": 758,
@@ -4123,20 +4323,28 @@
    "descEn": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
    "descVi": "",
    "descSrc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-   "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+   "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+   "lastRelease": null,
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 0
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "trycarlos/carlos",
    "repo": "trycarlos/carlos",
    "name": "carlos",
    "url": "https://github.com/trycarlos/carlos",
-   "stars": 357,
-   "pushed": "2026-12-11T03:08:56Z",
+   "stars": 358,
+   "pushed": "2026-12-12T01:23:25Z",
    "created": "2026-11-21T18:22:13Z",
    "eco": "Claude",
    "type": "Skill",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "trình duyệt",
@@ -4146,6 +4354,10 @@
     [
      "2026-12-11",
      357
+    ],
+    [
+     "2026-12-12",
+     358
     ]
    ],
    "starsPrev": 357,
@@ -4155,20 +4367,28 @@
    "descEn": "A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.",
    "descVi": "",
    "descSrc": "A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.",
-   "desc": "A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones."
+   "desc": "A web-first mobile OS built on Linux, where websites and PWAs feel like native apps: it is like ChromeOS for phones.",
+   "lastRelease": "2026-12-11T15:08:17Z",
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 0
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "sarwarner/dark-social-attribution",
    "repo": "sarwarner/dark-social-attribution",
    "name": "dark-social-attribution",
    "url": "https://github.com/sarwarner/dark-social-attribution",
-   "stars": 353,
+   "stars": 280,
    "pushed": "2026-12-05T23:06:19Z",
    "created": "2026-12-05T22:58:30Z",
    "eco": "Claude",
    "type": "Skill",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "tìm kiếm web",
@@ -4178,29 +4398,41 @@
     [
      "2026-12-11",
      353
+    ],
+    [
+     "2026-12-12",
+     280
     ]
    ],
    "starsPrev": 353,
-   "status": "moi",
+   "status": "giam",
    "location": "San Francisco",
    "country": "US",
    "descEn": "A Claude Code Skill that reconstructs unattributed (\"dark social\") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports.",
    "descVi": "",
    "descSrc": "A Claude Code Skill that reconstructs unattributed (\"dark social\") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports.",
-   "desc": "A Claude Code Skill that reconstructs unattributed (\"dark social\") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports."
+   "desc": "A Claude Code Skill that reconstructs unattributed (\"dark social\") traffic, branded-search lift, and conversion spikes from indirect time-series signals when UTM tracking under-reports.",
+   "lastRelease": null,
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 0
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "jaksenc/icon-design",
    "repo": "Jaksenc/icon-design",
    "name": "icon-design",
    "url": "https://github.com/Jaksenc/icon-design",
-   "stars": 343,
+   "stars": 524,
    "pushed": "2026-12-09T23:07:57Z",
    "created": "2026-12-09T23:07:50Z",
    "eco": "Chung",
    "type": "Plugin",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "thiết kế UI"
@@ -4209,6 +4441,10 @@
     [
      "2026-12-11",
      343
+    ],
+    [
+     "2026-12-12",
+     524
     ]
    ],
    "starsPrev": 343,
@@ -4218,20 +4454,28 @@
    "descEn": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
    "descVi": "",
    "descSrc": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
-   "desc": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch."
+   "desc": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+   "lastRelease": "2026-12-09T23:07:58Z",
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 1
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "ethanplusai/designtaste",
    "repo": "ethanplusai/designtaste",
    "name": "designtaste",
    "url": "https://github.com/ethanplusai/designtaste",
-   "stars": 333,
-   "pushed": "2026-12-11T05:39:36Z",
+   "stars": 341,
+   "pushed": "2026-12-12T10:29:59Z",
    "created": "2026-12-03T08:39:35Z",
    "eco": "Chung",
    "type": "Skill",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "thiết kế UI",
@@ -4243,6 +4487,10 @@
     [
      "2026-12-11",
      333
+    ],
+    [
+     "2026-12-12",
+     341
     ]
    ],
    "starsPrev": 333,
@@ -4252,20 +4500,28 @@
    "descEn": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
    "descVi": "",
    "descSrc": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
-   "desc": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists."
+   "desc": "Agent design skill, website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+   "lastRelease": null,
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 1
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "papapitufo/atlas",
    "repo": "papapitufo/atlas",
    "name": "atlas",
    "url": "https://github.com/papapitufo/atlas",
-   "stars": 326,
-   "pushed": "2026-12-11T04:33:24Z",
+   "stars": 635,
+   "pushed": "2026-12-12T03:12:51Z",
    "created": "2026-12-07T16:42:54Z",
    "eco": "Claude",
    "type": "Plugin",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code"
@@ -4274,6 +4530,10 @@
     [
      "2026-12-11",
      326
+    ],
+    [
+     "2026-12-12",
+     635
     ]
    ],
    "starsPrev": 326,
@@ -4283,20 +4543,28 @@
    "descEn": "Claude Code plugin: see a codebase as nested boxes, and what changed",
    "descVi": "",
    "descSrc": "Claude Code plugin: see a codebase as nested boxes, and what changed",
-   "desc": "Claude Code plugin: see a codebase as nested boxes, and what changed"
+   "desc": "Claude Code plugin: see a codebase as nested boxes, and what changed",
+   "lastRelease": "2026-12-12T03:10:51Z",
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 1
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "f/family-migration-story",
    "repo": "f/family-migration-story",
    "name": "family-migration-story",
    "url": "https://github.com/f/family-migration-story",
-   "stars": 291,
+   "stars": 297,
    "pushed": "2026-12-11T06:44:12Z",
    "created": "2026-11-26T14:00:19Z",
    "eco": "Claude",
    "type": "Skill",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "video"
@@ -4305,6 +4573,10 @@
     [
      "2026-12-11",
      291
+    ],
+    [
+     "2026-12-12",
+     297
     ]
    ],
    "starsPrev": 291,
@@ -4314,20 +4586,28 @@
    "descEn": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
    "descVi": "",
    "descSrc": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
-   "desc": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i"
+   "desc": "Soy ağacından kaynaklı aile tarihi raporu ve Türkçe seslendirmeli göç haritası videosu üreten Claude Code skill'i",
+   "lastRelease": "2026-11-26T14:00:41Z",
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 1
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "dicseek/gemlatch",
    "repo": "DicSeek/gemlatch",
    "name": "gemlatch",
    "url": "https://github.com/DicSeek/gemlatch",
-   "stars": 270,
-   "pushed": "2026-12-11T07:04:27Z",
+   "stars": 306,
+   "pushed": "2026-12-12T11:42:01Z",
    "created": "2026-11-30T11:27:43Z",
    "eco": "Chung",
    "type": "Plugin",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "code",
@@ -4341,6 +4621,10 @@
     [
      "2026-12-11",
      270
+    ],
+    [
+     "2026-12-12",
+     306
     ]
    ],
    "starsPrev": 270,
@@ -4350,20 +4634,28 @@
    "descEn": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
    "descVi": "",
    "descSrc": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
-   "desc": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理"
+   "desc": "Turn Gemini Web into a local Coding Agent or a 0-token-wait subagent for Claude Code, Cursor & Antigravity — Zero plugins, 100% official MCP, single Rust binary, any language, sandboxed patch & rollback | 把 Gemini 网页端变成你的本地 Coding Agent 与省额子代理",
+   "lastRelease": "2026-12-12T11:51:32Z",
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 0,
+    "plugins": 0
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "mingo07-dev/clean_your_phone",
    "repo": "Mingo07-dev/Clean_your_phone",
    "name": "Clean_your_phone",
    "url": "https://github.com/Mingo07-dev/Clean_your_phone",
-   "stars": 269,
+   "stars": 271,
    "pushed": "2026-12-03T20:57:19Z",
    "created": "2026-11-29T22:06:05Z",
    "eco": "Claude",
    "type": "Plugin",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "review code",
@@ -4374,6 +4666,10 @@
     [
      "2026-12-11",
      269
+    ],
+    [
+     "2026-12-12",
+     271
     ]
    ],
    "starsPrev": 269,
@@ -4383,20 +4679,28 @@
    "descEn": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
    "descVi": "",
    "descSrc": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
-   "desc": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve."
+   "desc": "🧹📱 Your AI phone technician: a Claude Code skill that safely debloats any Android phone (no root, fully reversible) and reviews iPhone privacy. Asks first, explains every app, removes only what you approve.",
+   "lastRelease": null,
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 1
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "mitchstares/drawio-design",
    "repo": "MitchStares/drawio-design",
    "name": "drawio-design",
    "url": "https://github.com/MitchStares/drawio-design",
-   "stars": 267,
+   "stars": 274,
    "pushed": "2026-11-29T23:00:34Z",
    "created": "2026-11-29T22:58:50Z",
    "eco": "Chung",
    "type": "Plugin",
    "found": "2026-12-11",
-   "checked": "2026-12-11",
+   "checked": "2026-12-12",
    "source": "tự tìm",
    "tags": [
     "thiết kế UI",
@@ -4406,6 +4710,10 @@
     [
      "2026-12-11",
      267
+    ],
+    [
+     "2026-12-12",
+     274
     ]
    ],
    "starsPrev": 267,
@@ -4415,7 +4723,15 @@
    "descEn": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export.",
    "descVi": "",
    "descSrc": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export.",
-   "desc": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export."
+   "desc": "Agent skill that draws editorial diagrams as native, editable draw.io files: 52 types, brand profiles, a checker and CLI export.",
+   "lastRelease": "2026-11-29T23:00:43Z",
+   "starred": false,
+   "lists": [],
+   "counts": {
+    "skills": 1,
+    "plugins": 1
+   },
+   "contentsAt": "2026-12-12"
   },
   {
    "id": "lemomo-ai/lemo-opuscar",
@@ -4909,6 +5225,819 @@
    "descVi": "Các kỹ năng và bộ công cụ nguồn mở cho phép Claude Code, Codex và các tác nhân mã hóa khác tạo video. 180 kho lưu trữ theo loại, mỗi kho được phân loại bảo mật. Tiếng Anh / 中文.",
    "descSrc": "Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each security-graded. English / 中文.",
    "desc": "Các kỹ năng và bộ công cụ nguồn mở cho phép Claude Code, Codex và các tác nhân mã hóa khác tạo video. 180 kho lưu trữ theo loại, mỗi kho được phân loại bảo mật. Tiếng Anh / 中文."
+  },
+  {
+   "id": "oil-oil/oil-slide",
+   "repo": "oil-oil/oil-slide",
+   "name": "oil-slide",
+   "url": "https://github.com/oil-oil/oil-slide",
+   "stars": 315,
+   "pushed": "2026-12-10T01:14:34Z",
+   "created": "2026-11-27T17:43:54Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "thiết kế UI",
+    "slide",
+    "ảnh"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     315
+    ]
+   ],
+   "starsPrev": 315,
+   "status": "moi",
+   "location": "",
+   "country": "CN",
+   "descEn": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+   "descVi": "",
+   "descSrc": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org",
+   "desc": "AI presentation generator for agents: designs the whole deck as images first, then rebuilds every slide as editable HTML and native PPTX. Also 3:4 Xiaohongshu carousels. 先出整套设计稿，再变成能改字的 PPT。Web app: slide.oiloil.org"
+  },
+  {
+   "id": "jonnyhlkw/muse-xkit",
+   "repo": "Jonnyhlkw/muse-xkit",
+   "name": "muse-xkit",
+   "url": "https://github.com/Jonnyhlkw/muse-xkit",
+   "stars": 311,
+   "pushed": "2026-12-12T11:41:29Z",
+   "created": "2026-12-10T06:37:54Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "tìm kiếm web"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     311
+    ]
+   ],
+   "starsPrev": 311,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+   "descVi": "",
+   "descSrc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+   "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only."
+  },
+  {
+   "id": "sergiobanhos/generate-icons",
+   "repo": "sergiobanhos/generate-icons",
+   "name": "generate-icons",
+   "url": "https://github.com/sergiobanhos/generate-icons",
+   "stars": 306,
+   "pushed": "2026-11-26T12:22:40Z",
+   "created": "2026-11-26T12:22:26Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "thiết kế UI",
+    "frontend"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     306
+    ]
+   ],
+   "starsPrev": 306,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).",
+   "descVi": "",
+   "descSrc": "Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG).",
+   "desc": "Agent skill that draws an original icon library matching your design system (React, Vue, Svelte, React Native, SVG)."
+  },
+  {
+   "id": "ryze-ai-adgent/seo-skills",
+   "repo": "Ryze-AI-Adgent/seo-skills",
+   "name": "seo-skills",
+   "url": "https://github.com/Ryze-AI-Adgent/seo-skills",
+   "stars": 278,
+   "pushed": "2026-12-03T00:18:26Z",
+   "created": "2026-12-03T00:15:50Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "tìm kiếm web",
+    "bảo mật",
+    "nghiên cứu",
+    "marketing"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     278
+    ]
+   ],
+   "starsPrev": 278,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access.",
+   "descVi": "",
+   "descSrc": "Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access.",
+   "desc": "Claude skills for Google Search Console audits, traffic drops, indexing, and keyword research, with optional Ryze AI access."
+  },
+  {
+   "id": "michaelheina/threejs-cinematic-skill-for-agents",
+   "repo": "michaelheina/threejs-cinematic-skill-for-agents",
+   "name": "threejs-cinematic-skill-for-agents",
+   "url": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+   "stars": 272,
+   "pushed": "2026-12-10T16:16:14Z",
+   "created": "2026-12-04T14:33:25Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "code",
+    "DevOps",
+    "cloud"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     272
+    ]
+   ],
+   "starsPrev": 272,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+   "descVi": "",
+   "descSrc": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor.",
+   "desc": "Give an AI agent a picture, get a real-time cinematic three.js scene. An open skill for Claude, Codex and other coding agents + two full trailer examples: Last Autumn on Earth and Last Harbor."
+  },
+  {
+   "id": "ryze-ai-adgent/meta-ads-skills",
+   "repo": "Ryze-AI-Adgent/meta-ads-skills",
+   "name": "meta-ads-skills",
+   "url": "https://github.com/Ryze-AI-Adgent/meta-ads-skills",
+   "stars": 272,
+   "pushed": "2026-12-03T00:18:16Z",
+   "created": "2026-12-03T00:16:09Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "kiểm thử",
+    "bảo mật",
+    "marketing"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     272
+    ]
+   ],
+   "starsPrev": 272,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Meta Ads Claude skills by Ryze AI for Facebook and Instagram audits, creative fatigue, overlap, and A/B tests.",
+   "descVi": "",
+   "descSrc": "Meta Ads Claude skills by Ryze AI for Facebook and Instagram audits, creative fatigue, overlap, and A/B tests.",
+   "desc": "Meta Ads Claude skills by Ryze AI for Facebook and Instagram audits, creative fatigue, overlap, and A/B tests."
+  },
+  {
+   "id": "ryze-ai-adgent/google-ads-skills",
+   "repo": "Ryze-AI-Adgent/google-ads-skills",
+   "name": "google-ads-skills",
+   "url": "https://github.com/Ryze-AI-Adgent/google-ads-skills",
+   "stars": 268,
+   "pushed": "2026-12-03T00:18:37Z",
+   "created": "2026-12-03T00:17:17Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "tìm kiếm web",
+    "bảo mật",
+    "marketing"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     268
+    ]
+   ],
+   "starsPrev": 268,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance Max.",
+   "descVi": "",
+   "descSrc": "Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance Max.",
+   "desc": "Google Ads Claude skills by Ryze AI for account audits, search terms, Smart Bidding, and Performance Max."
+  },
+  {
+   "id": "machina-exm/machinas-ugc-studio",
+   "repo": "machina-exm/machinas-ugc-studio",
+   "name": "machinas-ugc-studio",
+   "url": "https://github.com/machina-exm/machinas-ugc-studio",
+   "stars": 245,
+   "pushed": "2026-12-07T16:15:25Z",
+   "created": "2026-12-07T16:15:18Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [],
+   "hist": [
+    [
+     "2026-12-12",
+     245
+    ]
+   ],
+   "starsPrev": 245,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+   "descVi": "",
+   "descSrc": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)",
+   "desc": "Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)"
+  },
+  {
+   "id": "lbc9168/antigravity-codex-worker",
+   "repo": "lbc9168/antigravity-codex-worker",
+   "name": "antigravity-codex-worker",
+   "url": "https://github.com/lbc9168/antigravity-codex-worker",
+   "stars": 243,
+   "pushed": "2026-12-12T02:40:14Z",
+   "created": "2026-11-22T12:05:32Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "code",
+    "review code",
+    "agent"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     243
+    ]
+   ],
+   "starsPrev": 243,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "Antigravity Skill to orchestrate local OpenAI Codex CLI as a sandboxed coding worker while Gemini/Opus acts as Architect & Reviewer",
+   "descVi": "",
+   "descSrc": "Antigravity Skill to orchestrate local OpenAI Codex CLI as a sandboxed coding worker while Gemini/Opus acts as Architect & Reviewer",
+   "desc": "Antigravity Skill to orchestrate local OpenAI Codex CLI as a sandboxed coding worker while Gemini/Opus acts as Architect & Reviewer"
+  },
+  {
+   "id": "the-web-scraping-insider/awesome-web-scraping-skills",
+   "repo": "The-Web-Scraping-Insider/awesome-web-scraping-skills",
+   "name": "awesome-web-scraping-skills",
+   "url": "https://github.com/The-Web-Scraping-Insider/awesome-web-scraping-skills",
+   "stars": 217,
+   "pushed": "2026-12-11T21:56:11Z",
+   "created": "2026-11-26T16:19:09Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "tự tìm",
+   "tags": [
+    "trình duyệt",
+    "marketplace",
+    "giáo dục"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     217
+    ]
+   ],
+   "starsPrev": 217,
+   "status": "moi",
+   "location": "",
+   "country": "",
+   "descEn": "A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily.",
+   "descVi": "",
+   "descSrc": "A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily.",
+   "desc": "A curated, auto-ranked list of Agent Skills that teach Claude Code, Cursor, Codex and other AI agents to scrape the web. Stats refreshed daily."
+  },
+  {
+   "id": "ryze-ai-adgent/open-seo-mcp-claude-skills",
+   "repo": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+   "name": "open-seo-mcp-claude-skills",
+   "url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
+   "stars": 11778,
+   "pushed": "2026-12-03T00:16:30Z",
+   "created": "2026-08-29T23:37:01Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "tìm kiếm web",
+    "MCP",
+    "bảo mật",
+    "dữ liệu",
+    "nghiên cứu",
+    "marketing"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     11778
+    ]
+   ],
+   "starsPrev": 11778,
+   "status": "on",
+   "location": "",
+   "country": "",
+   "descEn": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+   "descVi": "",
+   "descSrc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
+   "desc": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector."
+  },
+  {
+   "id": "kaomei/stickman-video-director",
+   "repo": "kaomei/stickman-video-director",
+   "name": "stickman-video-director",
+   "url": "https://github.com/kaomei/stickman-video-director",
+   "stars": 11370,
+   "pushed": "2026-12-11T13:06:05Z",
+   "created": "2026-08-03T07:44:33Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "video",
+    "viết lách",
+    "tự động hoá"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     11370
+    ]
+   ],
+   "starsPrev": 11370,
+   "status": "on",
+   "location": "",
+   "country": "",
+   "descEn": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+   "descVi": "",
+   "descSrc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+   "desc": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT)."
+  },
+  {
+   "id": "miqdadbadjuber/anti-slop",
+   "repo": "miqdadbadjuber/anti-slop",
+   "name": "anti-slop",
+   "url": "https://github.com/miqdadbadjuber/anti-slop",
+   "stars": 11274,
+   "pushed": "2026-12-06T10:38:11Z",
+   "created": "2026-08-07T10:29:56Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "code",
+    "thiết kế UI",
+    "viết lách"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     11274
+    ]
+   ],
+   "starsPrev": 11274,
+   "status": "on",
+   "location": "Indonesia",
+   "country": "ID",
+   "descEn": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
+   "descVi": "",
+   "descSrc": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.",
+   "desc": "Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code."
+  },
+  {
+   "id": "ccch1mneyyy/dsh-tui",
+   "repo": "ccch1mneyyy/dsh-TUI",
+   "name": "dsh-TUI",
+   "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+   "stars": 8936,
+   "pushed": "2026-12-12T12:07:30Z",
+   "created": "2026-08-13T12:49:31Z",
+   "eco": "Claude",
+   "type": "Plugin",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "code",
+    "frontend"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     8936
+    ]
+   ],
+   "starsPrev": 8936,
+   "status": "on",
+   "location": "",
+   "country": "CN",
+   "descEn": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+   "descVi": "",
+   "descSrc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+   "desc": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装"
+  },
+  {
+   "id": "eternityspring/shuohao-skills",
+   "repo": "eternityspring/shuohao-skills",
+   "name": "shuohao-skills",
+   "url": "https://github.com/eternityspring/shuohao-skills",
+   "stars": 7663,
+   "pushed": "2026-12-09T09:57:24Z",
+   "created": "2026-08-06T10:38:49Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [],
+   "hist": [
+    [
+     "2026-12-12",
+     7663
+    ]
+   ],
+   "starsPrev": 7663,
+   "status": "on",
+   "location": "",
+   "country": "CN",
+   "descEn": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
+   "descVi": "",
+   "descSrc": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex.",
+   "desc": "AI 短剧制作的 skill 集合：拆角色、排大纲、出场景与道具设定、写剧本、切分镜 | Agent skills for AI short-drama production — character bibles, adaptation outlines, art bibles, screenplays, storyboards. Runs in Claude Code & codex."
+  },
+  {
+   "id": "s1dashu/ip-as-logo-skill",
+   "repo": "s1dashu/ip-as-logo-skill",
+   "name": "ip-as-logo-skill",
+   "url": "https://github.com/s1dashu/ip-as-logo-skill",
+   "stars": 6866,
+   "pushed": "2026-11-06T17:50:39Z",
+   "created": "2026-08-18T13:59:23Z",
+   "eco": "GPT",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "thiết kế UI",
+    "ảnh"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     6866
+    ]
+   ],
+   "starsPrev": 6866,
+   "status": "on",
+   "location": "",
+   "country": "",
+   "descEn": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
+   "descVi": "",
+   "descSrc": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos.",
+   "desc": "A compact Agent Skill for highly simplified, rounded, subtly neo-skeuomorphic IP mascot logos."
+  },
+  {
+   "id": "dmmulroy/anti-slop",
+   "repo": "dmmulroy/anti-slop",
+   "name": "anti-slop",
+   "url": "https://github.com/dmmulroy/anti-slop",
+   "stars": 6716,
+   "pushed": "2026-11-20T13:21:58Z",
+   "created": "2026-08-12T13:48:50Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [],
+   "hist": [
+    [
+     "2026-12-12",
+     6716
+    ]
+   ],
+   "starsPrev": 6716,
+   "status": "on",
+   "location": "Raleigh, NC",
+   "country": "",
+   "descEn": "Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns",
+   "descVi": "",
+   "descSrc": "Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns",
+   "desc": "Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns"
+  },
+  {
+   "id": "nateherkai/scroll-craft",
+   "repo": "nateherkai/scroll-craft",
+   "name": "scroll-craft",
+   "url": "https://github.com/nateherkai/scroll-craft",
+   "stars": 6284,
+   "pushed": "2026-09-30T13:31:42Z",
+   "created": "2026-08-22T15:25:08Z",
+   "eco": "Chung",
+   "type": "Plugin",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "code",
+    "thiết kế UI",
+    "frontend"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     6284
+    ]
+   ],
+   "starsPrev": 6284,
+   "status": "on",
+   "location": "",
+   "country": "",
+   "descEn": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+   "descVi": "",
+   "descSrc": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
+   "desc": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin."
+  },
+  {
+   "id": "appllama/appllama-skills",
+   "repo": "Appllama/appllama-skills",
+   "name": "appllama-skills",
+   "url": "https://github.com/Appllama/appllama-skills",
+   "stars": 6051,
+   "pushed": "2026-11-21T04:50:38Z",
+   "created": "2026-08-13T07:19:54Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "thiết kế UI",
+    "frontend",
+    "tìm kiếm web",
+    "bộ nhớ",
+    "MCP",
+    "mobile"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     6051
+    ]
+   ],
+   "starsPrev": 6051,
+   "status": "on",
+   "location": "",
+   "country": "",
+   "descEn": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+   "descVi": "",
+   "descSrc": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens.",
+   "desc": "A builder, not just a researcher. Agent skills that turn top-grossing app patterns into native-quality mobile screens."
+  },
+  {
+   "id": "scenario-labs/skills",
+   "repo": "scenario-labs/skills",
+   "name": "skills",
+   "url": "https://github.com/scenario-labs/skills",
+   "stars": 5043,
+   "pushed": "2026-12-12T00:59:17Z",
+   "created": "2026-08-12T10:08:49Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "video",
+    "ảnh",
+    "âm thanh",
+    "bộ nhớ",
+    "MCP",
+    "game"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     5043
+    ]
+   ],
+   "starsPrev": 5043,
+   "status": "on",
+   "location": "United States of America",
+   "country": "US",
+   "descEn": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "descVi": "",
+   "descSrc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+   "desc": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity."
+  },
+  {
+   "id": "kkkkhazix/human-writing",
+   "repo": "KKKKhazix/human-writing",
+   "name": "human-writing",
+   "url": "https://github.com/KKKKhazix/human-writing",
+   "stars": 4955,
+   "pushed": "2026-11-15T14:19:27Z",
+   "created": "2026-08-05T01:19:41Z",
+   "eco": "Chung",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "viết lách"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     4955
+    ]
+   ],
+   "starsPrev": 4955,
+   "status": "on",
+   "location": "",
+   "country": "CN",
+   "descEn": "让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。",
+   "descVi": "",
+   "descSrc": "让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。",
+   "desc": "让 AI 写的中文读起来像一个具体的人在说话。通用创作与改稿 Skill，开箱即用。"
+  },
+  {
+   "id": "leonxlnx/unlazy",
+   "repo": "Leonxlnx/unlazy",
+   "name": "unlazy",
+   "url": "https://github.com/Leonxlnx/unlazy",
+   "stars": 4613,
+   "pushed": "2026-09-03T09:31:17Z",
+   "created": "2026-08-09T23:39:12Z",
+   "eco": "Claude",
+   "type": "Skill",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "tìm kiếm web",
+    "nghiên cứu",
+    "văn phòng"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     4613
+    ]
+   ],
+   "starsPrev": 4613,
+   "status": "on",
+   "location": "Munich",
+   "country": "DE",
+   "descEn": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.",
+   "descVi": "",
+   "descSrc": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion.",
+   "desc": "Anti-laziness skill for AI agents. Core: the Depth Tree method, which splits a task N layers deep and gives every leaf the full time budget of the whole task, so effort multiplies with depth. Grounded in 2025-2026 research on model laziness, underthinking and premature completion."
+  },
+  {
+   "id": "liguobao/ds-harness-remote",
+   "repo": "liguobao/ds-harness-remote",
+   "name": "ds-harness-remote",
+   "url": "https://github.com/liguobao/ds-harness-remote",
+   "stars": 4527,
+   "pushed": "2026-12-12T10:52:44Z",
+   "created": "2026-08-14T15:33:53Z",
+   "eco": "Chung",
+   "type": "Plugin",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "mobile"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     4527
+    ]
+   ],
+   "starsPrev": 4527,
+   "status": "on",
+   "location": "shanghai",
+   "country": "CN",
+   "descEn": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
+   "descVi": "",
+   "descSrc": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)",
+   "desc": "基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)"
+  },
+  {
+   "id": "lennney/stop-that-shit",
+   "repo": "lennney/stop-that-shit",
+   "name": "stop-that-shit",
+   "url": "https://github.com/lennney/stop-that-shit",
+   "stars": 4242,
+   "pushed": "2026-12-08T00:37:51Z",
+   "created": "2026-08-11T15:31:45Z",
+   "eco": "Chung",
+   "type": "Plugin",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "code",
+    "tự động hoá"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     4242
+    ]
+   ],
+   "starsPrev": 4242,
+   "status": "on",
+   "location": "",
+   "country": "CN",
+   "descEn": "Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: stop unrequested hashes, checksums, and task-scope creep.",
+   "descVi": "",
+   "descSrc": "Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: stop unrequested hashes, checksums, and task-scope creep.",
+   "desc": "Stop That Shit（别再造史了）｜面向 Codex/GPT 场景的多平台 Hook + Skill Guard：拦截 AI coding agent 无需求的哈希、校验和与任务范围膨胀。 A multi-platform Hook + Skill Guard for AI coding agents in Codex/GPT workflows: stop unrequested hashes, checksums, and task-scope creep."
+  },
+  {
+   "id": "nanako0129/sepia",
+   "repo": "Nanako0129/sepia",
+   "name": "sepia",
+   "url": "https://github.com/Nanako0129/sepia",
+   "stars": 4088,
+   "pushed": "2026-12-07T09:24:41Z",
+   "created": "2026-08-28T05:56:49Z",
+   "eco": "Chung",
+   "type": "Plugin",
+   "found": "2026-12-12",
+   "checked": "2026-12-12",
+   "source": "quét quá khứ",
+   "tags": [
+    "code",
+    "viết lách",
+    "nghiên cứu"
+   ],
+   "hist": [
+    [
+     "2026-12-12",
+     4088
+    ]
+   ],
+   "starsPrev": 4088,
+   "status": "on",
+   "location": "Taiwan",
+   "country": "TW",
+   "descEn": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+   "descVi": "",
+   "descSrc": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136).",
+   "desc": "De-AI writing skill for any Agent Skills-compatible agent (77+ via the Skills CLI), with native plugins for Claude Code, Codex, Grok Build, and Antigravity. Narrative-architecture repair for fiction, venue-matched rules for professional prose. Based on StoryScope (arXiv:2604.03136)."
   }
  ],
  "ai": [
@@ -5078,7 +6207,7 @@
    "date": "2026-12-10",
    "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
    "titleVi": "",
-   "summary": "77 điểm, 41 bình luận trên Hacker News",
+   "summary": "81 điểm, 46 bình luận trên Hacker News",
    "source": "Hacker News",
    "url": "https://news.ycombinator.com/item?id=50840628",
    "heat": 1,
@@ -5198,8 +6327,8 @@
   }
  ],
  "meta": {
-  "lastRun": "2026-12-11",
-  "nextRun": "2026-12-12",
+  "lastRun": "2026-12-12",
+  "nextRun": "2026-12-13",
   "sources": [
    {
     "name": "GitHub tìm kiếm (repo mới nổi)",
@@ -5413,11 +6542,32 @@
    "oil-oil": "",
    "nykooi1": "Irvine, CA",
    "nano-muse": "China",
-   "vincentwei1021": ""
+   "vincentwei1021": "",
+   "jonnyhlkw": "",
+   "sergiobanhos": "",
+   "ryze-ai-adgent": "",
+   "michaelheina": "",
+   "machina-exm": "",
+   "lbc9168": "",
+   "the-web-scraping-insider": "",
+   "kaomei": "",
+   "miqdadbadjuber": "Indonesia",
+   "ccch1mneyyy": "",
+   "eternityspring": "",
+   "s1dashu": "",
+   "dmmulroy": "Raleigh, NC",
+   "nateherkai": "",
+   "appllama": "",
+   "scenario-labs": "United States of America",
+   "kkkkhazix": "",
+   "leonxlnx": "Munich",
+   "liguobao": "shanghai",
+   "lennney": "",
+   "nanako0129": "Taiwan"
   },
-  "backfill": "2026-08",
+  "backfill": "2026-07",
   "backfillLast": {
-   "month": "2026-09",
+   "month": "2026-08",
    "added": 15
   }
  }
